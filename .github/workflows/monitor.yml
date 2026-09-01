@@ -7,6 +7,11 @@ on:
   schedule:
     - cron: 0,30 13-21 * * 1-5
   workflow_dispatch:
+    inputs:
+      force_notify:
+        description: Send a test push even if nothing new
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -42,8 +47,7 @@ jobs:
       - name: Run signal scan
         env:
           DJT_WEBHOOK_URL: ${{ secrets.DJT_WEBHOOK_URL }}
-          DJT_WEBHOOK_STYLE: ${{ vars.DJT_WEBHOOK_STYLE }}
-          DJT_FORCE_NOTIFY: ${{ vars.DJT_FORCE_NOTIFY }}
+          DJT_FORCE_NOTIFY: ${{ inputs.force_notify }}
         run: python3 djt_signals.py
 
       - name: Commit updated state

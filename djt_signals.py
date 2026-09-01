@@ -73,8 +73,14 @@ CONFIG = {
 
 STATE_FILE = os.environ.get("DJT_STATE_FILE", "state.json")
 WEBHOOK_URL = os.environ.get("DJT_WEBHOOK_URL", "").strip()
-WEBHOOK_STYLE = os.environ.get("DJT_WEBHOOK_STYLE", "ntfy").strip().lower()
-FORCE_NOTIFY = os.environ.get("DJT_FORCE_NOTIFY", "").strip() == "1"
+
+# GitHub Actions always defines these env vars, handing over an empty string when
+# the underlying secret/variable is unset. So `.get(key, default)` never fires its
+# default here - the empty string has to be caught explicitly.
+WEBHOOK_STYLE = os.environ.get("DJT_WEBHOOK_STYLE", "").strip().lower() or "ntfy"
+FORCE_NOTIFY = os.environ.get("DJT_FORCE_NOTIFY", "").strip().lower() in (
+    "1", "true", "yes", "on",
+)
 
 
 # ---------------------------------------------------------------------------
@@ -161,30 +167,88 @@ class Report:
 # DATA FETCH  (network - each wrapped so one failure can't kill the run)
 # ---------------------------------------------------------------------------
 
-def fetch_prices(days: int) -> pd.DataFrame:
-    """Daily OHLCV via yfinance. Returns a clean, column-normalized frame."""
-    import yfinance as yf
+NEEDED_COLS = ["Open", "High", "Low", "Close", "Volume"]
 
-    tk = yf.Ticker(TICKER)
-    df = tk.history(period=f"{days}d", interval="1d", auto_adjust=False)
 
+def _validate_bars(df: pd.DataFrame, source: str) -> pd.DataFrame:
     if df is None or df.empty:
-        raise RuntimeError("yfinance returned no price history")
+        raise RuntimeError(f"{source} returned no rows")
 
     # yfinance occasionally hands back a MultiIndex; flatten defensively.
     if isinstance(df.columns, pd.MultiIndex):
         df.columns = df.columns.get_level_values(0)
 
     df = df.rename(columns=str.title)
-    needed = ["Open", "High", "Low", "Close", "Volume"]
-    missing = [c for c in needed if c not in df.columns]
+    missing = [c for c in NEEDED_COLS if c not in df.columns]
     if missing:
-        raise RuntimeError(f"price data missing columns: {missing}")
+        raise RuntimeError(f"{source} missing columns: {missing}")
 
-    df = df[needed].dropna(subset=["Close"])
+    df = df[NEEDED_COLS].dropna(subset=["Close"]).sort_index()
     if len(df) < 30:
-        raise RuntimeError(f"only {len(df)} usable bars; need >= 30")
+        raise RuntimeError(f"{source} gave only {len(df)} usable bars; need >= 30")
     return df
+
+
+def _fetch_yahoo(days: int) -> pd.DataFrame:
+    import yfinance as yf
+
+    tk = yf.Ticker(TICKER)
+    df = tk.history(period=f"{days}d", interval="1d", auto_adjust=False)
+    return _validate_bars(df, "yahoo")
+
+
+def _fetch_stooq() -> pd.DataFrame:
+    """
+    Fallback daily OHLCV from Stooq: free, no key, and - crucially - it does not
+    block datacenter IP ranges the way Yahoo does. Returns full available history.
+    """
+    import io
+    import urllib.request
+
+    url = f"https://stooq.com/q/d/l/?s={TICKER.lower()}.us&i=d"
+    req = urllib.request.Request(url, headers={"User-Agent": "djt-monitor/1.0"})
+    with urllib.request.urlopen(req, timeout=45) as resp:
+        text = resp.read().decode("utf-8", errors="replace")
+
+    if "Date" not in text[:200]:
+        raise RuntimeError("stooq returned an unexpected payload (rate limited?)")
+
+    df = pd.read_csv(io.StringIO(text), parse_dates=["Date"]).set_index("Date")
+    return _validate_bars(df, "stooq")
+
+
+def fetch_prices(days: int) -> pd.DataFrame:
+    """
+    Daily OHLCV with retries and a fallback source.
+
+    Yahoo rate-limits and increasingly blocks cloud/datacenter IPs, which is
+    exactly what a GitHub Actions runner looks like. So: retry Yahoo a few times
+    with backoff, then fall back to Stooq rather than failing the whole run.
+    """
+    import time
+
+    last_err: Exception | None = None
+
+    for attempt in range(1, 4):
+        try:
+            df = _fetch_yahoo(days)
+            print(f"[data] yahoo ok ({len(df)} bars, attempt {attempt})")
+            return df
+        except Exception as exc:
+            last_err = exc
+            print(f"[data] yahoo attempt {attempt} failed: {exc}")
+            if attempt < 3:
+                time.sleep(attempt * 5)  # 5s, then 10s
+
+    print("[data] yahoo exhausted, falling back to stooq")
+    try:
+        df = _fetch_stooq()
+        print(f"[data] stooq ok ({len(df)} bars)")
+        return df
+    except Exception as exc:
+        raise RuntimeError(
+            f"all price sources failed - yahoo: {last_err} | stooq: {exc}"
+        ) from exc
 
 
 def fetch_short_interest() -> dict:

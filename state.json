@@ -1,25 +1,25 @@
 {
   "ticker": "DJT",
-  "generated_at": "2026-09-01T21:33:58.304893+00:00",
+  "generated_at": "2026-09-01T21:39:44.084691+00:00",
   "price": 9.0600004196167,
   "change_pct": -7.26714436930016,
   "readings": {
     "volatility": {
-      "bbw": 31.68165357015116,
-      "bbw_percentile": 82.53968253968253,
+      "bbw": 29.850388804276246,
+      "bbw_percentile": 79.36507936507937,
       "squeeze_on": false,
       "days_in_squeeze": 0,
-      "momentum": -0.11399977207183909,
-      "atr_pct": 6.008008987259155
+      "momentum": -0.09637477397918737,
+      "atr_pct": 5.912444714853334
     },
     "volume": {
       "volume": 3340149,
-      "avg_volume_20d": 4311767,
-      "rvol": 0.7746588930717958,
-      "volume_zscore": -0.8556195110316577,
+      "avg_volume_20d": 4222012,
+      "rvol": 0.7911272265433513,
+      "volume_zscore": -0.7390580504865295,
       "return_pct": -7.26714436930016,
-      "return_10d_pct": 12.406947244893018,
-      "avg_rvol_10d": 0.8555175239934616
+      "return_10d_pct": 8.502994080366765,
+      "avg_rvol_10d": 0.8606943470424582
     },
     "short_interest": {
       "shares_short": 16159778.0,
@@ -31,15 +31,11 @@
       "shares_short_change_pct": -2.351901269648171,
       "above_20d_ma": false,
       "squeeze_risk_score": 40.6
-    },
-    "news": {
-      "recent_volume": 0.2357,
-      "baseline_volume": 0.3478285714285714,
-      "zscore": -0.6086812926279582,
-      "headlines": []
     }
   },
   "signals": [],
-  "errors": [],
+  "errors": [
+    "news: HTTP Error 429: Too Many Requests"
+  ],
   "composite_state": "QUIET - no active signals"
 }

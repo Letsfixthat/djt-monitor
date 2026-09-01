@@ -1,0 +1,2 @@
+# djt-monitor
+Stock monitor 

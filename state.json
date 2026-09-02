@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-02T12:56:20.286868+00:00",
+  "generated_at": "2026-09-02T13:04:27.312601+00:00",
   "mode": "PREMARKET",
   "market": {
     "symbol": "SPY",
@@ -12,13 +12,13 @@
     "return_20d_pct": -1.2381195573069936,
     "regime": "RISK-ON",
     "spy_session_move_pct": null,
-    "spy_premarket_pct": -0.05134412584115733
+    "spy_premarket_pct": -0.011857661450953572
   },
   "tickers": {
     "DJT": {
       "ticker": "DJT",
       "name": "Trump Media",
-      "generated_at": "2026-09-02T12:56:20.286887+00:00",
+      "generated_at": "2026-09-02T13:04:27.312622+00:00",
       "price": 9.0600004196167,
       "change_pct": -7.26714436930016,
       "readings": {
@@ -87,7 +87,7 @@
           "realized_vol": 0.6320703371307895,
           "realized_vol_pct": 63.20703371307895,
           "iv_rv_ratio": 0.09889623247272465,
-          "iv_rank": 0.0,
+          "iv_rank": 50.0,
           "iv_rank_days_history": 2,
           "iv_rank_usable": false,
           "term_structure": 1.0,
@@ -151,8 +151,8 @@
           "date": "2026-09-02",
           "prior_close": 9.0600004196167,
           "atr_pct": 5.912444714853334,
-          "premarket_last": 9.04,
-          "premarket_change_pct": -0.22075517318294047,
+          "premarket_last": 9.0845,
+          "premarket_change_pct": 0.27041478199332225,
           "note": "pre-market print"
         }
       },
@@ -162,7 +162,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 0.10",
-          "detail": "ATM IV 6% vs realized 63% (ratio 0.10). IV rank 0 but only 2d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.8% over 30d, \u00b12.9% over 79d.",
+          "detail": "ATM IV 6% vs realized 63% (ratio 0.10). IV rank 50 but only 2d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.8% over 30d, \u00b12.9% over 79d.",
           "value": 0.09889623247272465
         },
         {
@@ -183,14 +183,14 @@
         }
       ],
       "errors": [
-        "news: <urlopen error timed out>"
+        "news: <urlopen error _ssl.c:983: The handshake operation timed out>"
       ],
       "composite_state": "ACTIVE - LEVELS, OPTIONS"
     },
     "F": {
       "ticker": "F",
       "name": "Ford",
-      "generated_at": "2026-09-02T12:57:10.091825+00:00",
+      "generated_at": "2026-09-02T13:05:17.845478+00:00",
       "price": 13.84000015258789,
       "change_pct": -0.7173560316036998,
       "readings": {
@@ -263,7 +263,7 @@
           "realized_vol": 0.32049961464836546,
           "realized_vol_pct": 32.04996146483655,
           "iv_rv_ratio": 0.0731584830475539,
-          "iv_rank": 0.0,
+          "iv_rank": 50.0,
           "iv_rank_days_history": 2,
           "iv_rank_usable": false,
           "term_structure": 0.500106644982187,
@@ -327,8 +327,8 @@
           "date": "2026-09-02",
           "prior_close": 13.84000015258789,
           "atr_pct": 2.915361785268523,
-          "premarket_last": 13.86,
-          "premarket_change_pct": 0.14450756641335438,
+          "premarket_last": 13.87,
+          "premarket_change_pct": 0.21676190087684954,
           "note": "pre-market print"
         }
       },
@@ -354,7 +354,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 0.07",
-          "detail": "ATM IV 2% vs realized 32% (ratio 0.07). IV rank 0 but only 2d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b10.7% over 30d, \u00b12.2% over 79d.",
+          "detail": "ATM IV 2% vs realized 32% (ratio 0.07). IV rank 50 but only 2d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b10.7% over 30d, \u00b12.2% over 79d.",
           "value": 0.0731584830475539
         },
         {
@@ -375,14 +375,14 @@
         }
       ],
       "errors": [
-        "news: HTTP Error 429: Too Many Requests"
+        "news: <urlopen error _ssl.c:983: The handshake operation timed out>"
       ],
       "composite_state": "CONVERGENCE - multiple independent signals firing"
     },
     "STLA": {
       "ticker": "STLA",
       "name": "Stellantis",
-      "generated_at": "2026-09-02T12:57:39.867249+00:00",
+      "generated_at": "2026-09-02T13:06:09.571494+00:00",
       "price": 5.349999904632568,
       "change_pct": -2.550088749039814,
       "readings": {
@@ -513,15 +513,9 @@
           "date": "2026-09-02",
           "prior_close": 5.349999904632568,
           "atr_pct": 3.8719481221032366,
-          "premarket_last": 5.2798,
-          "premarket_change_pct": -1.3121477735314024,
+          "premarket_last": 5.2785,
+          "premarket_change_pct": -1.336446839385108,
           "note": "pre-market print"
-        },
-        "news": {
-          "recent_volume": 0.0161,
-          "baseline_volume": 0.025985714285714282,
-          "zscore": -1.6544327597402853,
-          "headlines": []
         }
       },
       "signals": [
@@ -550,7 +544,9 @@
           "value": 4.490139041963985
         }
       ],
-      "errors": [],
+      "errors": [
+        "news: <urlopen error timed out>"
+      ],
       "composite_state": "CONVERGENCE - multiple independent signals firing"
     }
   },

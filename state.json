@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-03T13:04:40.205645+00:00",
+  "generated_at": "2026-09-03T13:24:49.946269+00:00",
   "mode": "PREMARKET",
   "market": {
     "symbol": "SPY",
@@ -12,13 +12,13 @@
     "return_20d_pct": -0.6014633880629727,
     "regime": "RISK-ON",
     "spy_session_move_pct": null,
-    "spy_premarket_pct": 0.2653075078046907
+    "spy_premarket_pct": 0.3020449234910849
   },
   "tickers": {
     "DJT": {
       "ticker": "DJT",
       "name": "Trump Media",
-      "generated_at": "2026-09-03T13:04:40.205679+00:00",
+      "generated_at": "2026-09-03T13:24:49.946297+00:00",
       "price": 9.140000343322754,
       "change_pct": 0.8830013245125112,
       "readings": {
@@ -151,9 +151,15 @@
           "date": "2026-09-03",
           "prior_close": 9.140000343322754,
           "atr_pct": 5.912967922409249,
-          "premarket_last": 9.22,
-          "premarket_change_pct": 0.8752697338320292,
+          "premarket_last": 9.24,
+          "premarket_change_pct": 1.0940881063566055,
           "note": "pre-market print"
+        },
+        "news": {
+          "recent_volume": 0.2463,
+          "baseline_volume": 0.24572857142857146,
+          "zscore": 0.00884911053863596,
+          "headlines": []
         }
       },
       "signals": [
@@ -174,15 +180,13 @@
           "value": -1.94201576901466
         }
       ],
-      "errors": [
-        "news: <urlopen error timed out>"
-      ],
+      "errors": [],
       "composite_state": "ACTIVE - LEVELS, OPTIONS"
     },
     "F": {
       "ticker": "F",
       "name": "Ford",
-      "generated_at": "2026-09-03T13:05:29.919242+00:00",
+      "generated_at": "2026-09-03T13:25:23.633730+00:00",
       "price": 14.140000343322754,
       "change_pct": 2.167631412047122,
       "readings": {
@@ -319,8 +323,8 @@
           "date": "2026-09-03",
           "prior_close": 14.140000343322754,
           "atr_pct": 2.8871075755055293,
-          "premarket_last": 14.25,
-          "premarket_change_pct": 0.7779324894372497,
+          "premarket_last": 14.26,
+          "premarket_change_pct": 0.8486538455701798,
           "note": "pre-market print"
         }
       },
@@ -374,7 +378,7 @@
     "STLA": {
       "ticker": "STLA",
       "name": "Stellantis",
-      "generated_at": "2026-09-03T13:06:22.264260+00:00",
+      "generated_at": "2026-09-03T13:26:33.437915+00:00",
       "price": 5.269999980926514,
       "change_pct": -1.4953257034038936,
       "readings": {
@@ -505,8 +509,8 @@
           "date": "2026-09-03",
           "prior_close": 5.269999980926514,
           "atr_pct": 4.00776087383227,
-          "premarket_last": 5.31,
-          "premarket_change_pct": 0.7590136474052489,
+          "premarket_last": 5.34,
+          "premarket_change_pct": 1.3282736115148852,
           "note": "pre-market print"
         }
       },
@@ -553,7 +557,7 @@
         }
       ],
       "errors": [
-        "news: <urlopen error timed out>"
+        "news: HTTP Error 429: Too Many Requests"
       ],
       "composite_state": "CONVERGENCE - multiple independent signals firing"
     }

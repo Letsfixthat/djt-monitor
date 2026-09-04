@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-09-04T20:04:42.515518+00:00",
+  "generated_at": "2026-09-04T20:36:13.481406+00:00",
   "mode": "CLOSE",
   "market": {
     "symbol": "SPY",
-    "price": 770.239990234375,
+    "price": 770.1900024414062,
     "above_200d_ma": true,
-    "drawdown_from_60d_high_pct": -0.9821585078007566,
-    "realized_vol_pct": 8.102233304141116,
+    "drawdown_from_60d_high_pct": -0.9885846651328634,
+    "realized_vol_pct": 8.106081642874283,
     "realized_vol_percentile": 7.142857142857142,
-    "return_5d_pct": 0.11568397695205235,
-    "return_20d_pct": -0.3905567975984403,
+    "return_5d_pct": 0.10918657075786875,
+    "return_20d_pct": -0.39702134928059074,
     "regime": "RISK-ON",
     "spy_session_move_pct": null,
     "spy_premarket_pct": null
@@ -18,24 +18,24 @@
     "DJT": {
       "ticker": "DJT",
       "name": "Trump Media",
-      "generated_at": "2026-09-04T20:04:42.515533+00:00",
+      "generated_at": "2026-09-04T20:36:13.481429+00:00",
       "price": 9.020000457763672,
       "change_pct": -5.25210058779193,
       "readings": {
         "relative": {
           "available": true,
-          "beta": 2.09531906135205,
+          "beta": 2.095938275738048,
           "actual_move_pct": -6.382976196250034,
-          "market_move_pct": 0.11568397695205235,
-          "explained_by_market_pct": 0.2423948420006465,
-          "idiosyncratic_move_pct": -6.389880899370377,
-          "idiosyncratic_zscore": -0.7365927906486337,
-          "idio_5d_pct": -6.389880899370377,
-          "idio_5d_zscore": -0.7365927906486337,
-          "idio_20d_pct": -9.981209881435383,
-          "idio_20d_zscore": -0.8127467558972822,
-          "idio_60d_pct": 6.61792887964186,
-          "idio_60d_zscore": 0.9771572436702958
+          "market_move_pct": 0.10918657075786875,
+          "explained_by_market_pct": 0.22884831284799778,
+          "idiosyncratic_move_pct": -6.3760953639028255,
+          "idiosyncratic_zscore": -0.7352078939641278,
+          "idio_5d_pct": -6.3760953639028255,
+          "idio_5d_zscore": -0.7352078939641278,
+          "idio_20d_pct": -9.96742434596783,
+          "idio_20d_zscore": -0.8117719018155922,
+          "idio_60d_pct": 6.631714415109413,
+          "idio_60d_zscore": 0.9778646768393092
         },
         "volatility": {
           "bbw": 25.319076671264508,
@@ -46,13 +46,13 @@
           "atr_pct": 5.922018171240473
         },
         "volume": {
-          "volume": 4276035,
-          "avg_volume_20d": 4234046,
-          "rvol": 1.0099168130347167,
-          "volume_zscore": 0.0355380673788505,
+          "volume": 4437964,
+          "avg_volume_20d": 4242143,
+          "rvol": 1.0461608179563575,
+          "volume_zscore": 0.16562486994942216,
           "return_pct": -5.25210058779193,
           "return_10d_pct": -3.010749755146691,
-          "avg_rvol_10d": 0.8368612390559462
+          "avg_rvol_10d": 0.8404856395481104
         },
         "short_interest": {
           "shares_short": 16159778.0,
@@ -76,21 +76,21 @@
           "trend_state": "DOWNTREND"
         },
         "options": {
-          "iv_30d": 0.65039412109375,
+          "iv_30d": 0.6962920996093751,
           "dte_30d": 28,
           "expiry_30d": "2026-10-02",
-          "expected_move_30d_pct": 18.01395985088758,
-          "iv_90d": 0.7514673291015624,
+          "expected_move_30d_pct": 19.285195729875777,
+          "iv_90d": 0.749025947265625,
           "dte_90d": 77,
           "expiry_90d": "2026-11-20",
-          "expected_move_90d_pct": 34.515091913038965,
+          "expected_move_90d_pct": 34.402958603713394,
           "realized_vol": 0.6549688230660282,
           "realized_vol_pct": 65.49688230660283,
-          "iv_rv_ratio": 0.9930153897236464,
+          "iv_rv_ratio": 1.063091974897225,
           "iv_rank": 100.0,
           "iv_rank_days_history": 4,
           "iv_rank_usable": false,
-          "term_structure": 0.8654988658939394,
+          "term_structure": 0.9295967678439462,
           "spot": 9.020000457763672
         },
         "structure": {
@@ -152,9 +152,9 @@
           "rsi": 47.93294588650672
         },
         "news": {
-          "recent_volume": 0.3258,
+          "recent_volume": 0.3479,
           "baseline_volume": 0.25281428571428577,
-          "zscore": 1.3595099380391713,
+          "zscore": 1.7711681635523053,
           "headlines": []
         }
       },
@@ -164,7 +164,7 @@
           "family": "LEVELS",
           "level": "WATCH",
           "headline": "RESISTANCE INSIDE EXPECTED MOVE - $9.92 (+10.0%)",
-          "detail": "The market prices \u00b118.0% over 28d, but resistance sits only +10.0% away with 2 touches (last tested 34 bars ago). A call struck beyond that level needs a genuine break, not just drift.",
+          "detail": "The market prices \u00b119.3% over 28d, but resistance sits only +10.0% away with 2 touches (last tested 34 bars ago). A call struck beyond that level needs a genuine break, not just drift.",
           "value": 9.977822315470375
         },
         {
@@ -190,24 +190,24 @@
     "F": {
       "ticker": "F",
       "name": "Ford",
-      "generated_at": "2026-09-04T20:05:00.533224+00:00",
+      "generated_at": "2026-09-04T20:36:34.926790+00:00",
       "price": 14.619999885559082,
       "change_pct": 1.45732158480687,
       "readings": {
         "relative": {
           "available": true,
-          "beta": 0.5444210602699038,
+          "beta": 0.5440845429777629,
           "actual_move_pct": 5.331410410784221,
-          "market_move_pct": 0.11568397695205235,
-          "explained_by_market_pct": 0.06298079338847545,
-          "idiosyncratic_move_pct": 5.080506153198088,
-          "idiosyncratic_zscore": 1.2161276596425197,
-          "idio_5d_pct": 5.080506153198088,
-          "idio_5d_zscore": 1.2161276596425197,
-          "idio_20d_pct": 5.145718065029989,
-          "idio_20d_zscore": 1.0578529809607393,
-          "idio_60d_pct": -5.2572444484745,
-          "idio_60d_zscore": -0.8608798357173854
+          "market_move_pct": 0.10918657075786875,
+          "explained_by_market_pct": 0.05940672545010419,
+          "idiosyncratic_move_pct": 5.08389629933283,
+          "idiosyncratic_zscore": 1.2168075137318641,
+          "idio_5d_pct": 5.08389629933283,
+          "idio_5d_zscore": 1.2168075137318641,
+          "idio_20d_pct": 5.14910821116473,
+          "idio_20d_zscore": 1.0583043547268327,
+          "idio_60d_pct": -5.253854302339758,
+          "idio_60d_zscore": -0.8605588001749149
         },
         "volatility": {
           "bbw": 6.741443441356256,
@@ -218,13 +218,13 @@
           "atr_pct": 2.7597803308157474
         },
         "volume": {
-          "volume": 31588696,
-          "avg_volume_20d": 40061509,
-          "rvol": 0.7885048805624396,
-          "volume_zscore": -0.9617929098824933,
+          "volume": 38777911,
+          "avg_volume_20d": 40420970,
+          "rvol": 0.9593513087973095,
+          "volume_zscore": -0.19104157565718224,
           "return_pct": 1.45732158480687,
           "return_10d_pct": 4.953334998326797,
-          "avg_rvol_10d": 0.9926113064220505
+          "avg_rvol_10d": 1.0096959492455375
         },
         "short_interest": {
           "shares_short": 1665.0,
@@ -252,21 +252,21 @@
           "days_until": 47
         },
         "options": {
-          "iv_30d": 0.31055376953124997,
+          "iv_30d": 0.31641308593749995,
           "dte_30d": 28,
           "expiry_30d": "2026-10-02",
-          "expected_move_30d_pct": 8.601404831996245,
+          "expected_move_30d_pct": 8.763690263356438,
           "iv_90d": 0.3752503881835937,
           "dte_90d": 77,
           "expiry_90d": "2026-11-20",
           "expected_move_90d_pct": 17.23534894596838,
           "realized_vol": 0.32317538721103695,
           "realized_vol_pct": 32.317538721103695,
-          "iv_rv_ratio": 0.9609449909267226,
-          "iv_rank": 0.0,
+          "iv_rv_ratio": 0.9790754446621235,
+          "iv_rank": 25.0,
           "iv_rank_days_history": 4,
           "iv_rank_usable": false,
-          "term_structure": 0.8275908015298562,
+          "term_structure": 0.8432052195045107,
           "spot": 14.619999885559082
         },
         "structure": {
@@ -346,7 +346,7 @@
           "family": "LEVELS",
           "level": "WATCH",
           "headline": "RESISTANCE INSIDE EXPECTED MOVE - $14.87 (+1.7%)",
-          "detail": "The market prices \u00b18.6% over 28d, but resistance sits only +1.7% away with 2 touches (last tested 78 bars ago). A call struck beyond that level needs a genuine break, not just drift.",
+          "detail": "The market prices \u00b18.8% over 28d, but resistance sits only +1.7% away with 2 touches (last tested 78 bars ago). A call struck beyond that level needs a genuine break, not just drift.",
           "value": 1.709986333494684
         },
         {
@@ -382,24 +382,24 @@
     "STLA": {
       "ticker": "STLA",
       "name": "Stellantis",
-      "generated_at": "2026-09-04T20:05:18.226449+00:00",
+      "generated_at": "2026-09-04T20:36:50.267295+00:00",
       "price": 5.559999942779541,
       "change_pct": 1.2750487172993097,
       "readings": {
         "relative": {
           "available": true,
-          "beta": 1.1950751481744508,
+          "beta": 1.1946090574411992,
           "actual_move_pct": 2.5830233305333072,
-          "market_move_pct": 0.11568397695205235,
-          "explained_by_market_pct": 0.1382510458973837,
-          "idiosyncratic_move_pct": 2.4004947025740386,
-          "idiosyncratic_zscore": 0.8729473380014934,
-          "idio_5d_pct": 2.4004947025740386,
-          "idio_5d_zscore": 0.8729473380014934,
-          "idio_20d_pct": 1.820717415370831,
-          "idio_20d_zscore": 1.4265829136103325,
-          "idio_60d_pct": -24.450437257459516,
-          "idio_60d_zscore": 0.6362449489553818
+          "market_move_pct": 0.10918657075786875,
+          "explained_by_market_pct": 0.1304352663782944,
+          "idiosyncratic_move_pct": 2.40804158477291,
+          "idiosyncratic_zscore": 0.8742634295677498,
+          "idio_5d_pct": 2.40804158477291,
+          "idio_5d_zscore": 0.8742634295677498,
+          "idio_20d_pct": 1.8282642975697025,
+          "idio_20d_zscore": 1.42731310160623,
+          "idio_60d_pct": -24.442890375260646,
+          "idio_60d_zscore": 0.6368898282947778
         },
         "volatility": {
           "bbw": 10.427149169928548,
@@ -410,13 +410,13 @@
           "atr_pct": 3.539094451234548
         },
         "volume": {
-          "volume": 15647252,
-          "avg_volume_20d": 19761667,
-          "rvol": 0.7917981577627587,
-          "volume_zscore": -0.805866989514067,
+          "volume": 16230650,
+          "avg_volume_20d": 19790837,
+          "rvol": 0.8201093056319623,
+          "volume_zscore": -0.7003272636929441,
           "return_pct": 1.2750487172993097,
           "return_10d_pct": 6.513413146620217,
-          "avg_rvol_10d": 0.9413881137615192
+          "avg_rvol_10d": 0.9442192285484395
         },
         "short_interest": {
           "shares_short": 130665888.0,
@@ -444,21 +444,21 @@
           "days_until": 53
         },
         "options": {
-          "iv_30d": 0.48242705078125003,
+          "iv_30d": 0.48145049804687495,
           "dte_30d": 28,
           "expiry_30d": "2026-10-02",
-          "expected_move_30d_pct": 13.361777485228643,
+          "expected_move_30d_pct": 13.334729913335277,
           "iv_90d": 0.49463395996093756,
           "dte_90d": 105,
           "expiry_90d": "2026-12-18",
           "expected_move_90d_pct": 26.529688309874594,
           "realized_vol": 0.4701554438700458,
           "realized_vol_pct": 47.01554438700458,
-          "iv_rv_ratio": 1.0261011694561941,
+          "iv_rv_ratio": 1.0240240846385928,
           "iv_rank": 0.0,
           "iv_rank_days_history": 4,
           "iv_rank_usable": false,
-          "term_structure": 0.9753213281581969,
+          "term_structure": 0.9733470344108526,
           "spot": 5.559999942779541
         },
         "structure": {
@@ -532,7 +532,7 @@
           "family": "LEVELS",
           "level": "WATCH",
           "headline": "RESISTANCE INSIDE EXPECTED MOVE - $5.57 (+0.2%)",
-          "detail": "The market prices \u00b113.4% over 28d, but resistance sits only +0.2% away with 2 touches (last tested 29 bars ago). A call struck beyond that level needs a genuine break, not just drift.",
+          "detail": "The market prices \u00b113.3% over 28d, but resistance sits only +0.2% away with 2 touches (last tested 29 bars ago). A call struck beyond that level needs a genuine break, not just drift.",
           "value": 0.17985594543472594
         },
         {
@@ -574,7 +574,7 @@
       },
       {
         "d": "2026-09-04",
-        "iv": 0.6504
+        "iv": 0.6963
       }
     ],
     "F": [
@@ -592,7 +592,7 @@
       },
       {
         "d": "2026-09-04",
-        "iv": 0.3106
+        "iv": 0.3164
       }
     ],
     "STLA": [
@@ -610,7 +610,7 @@
       },
       {
         "d": "2026-09-04",
-        "iv": 0.4824
+        "iv": 0.4815
       }
     ]
   },

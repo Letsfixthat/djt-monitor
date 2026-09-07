@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-07T14:37:55.827540+00:00",
+  "generated_at": "2026-09-07T14:52:15.936178+00:00",
   "mode": "EARLY",
   "market": {
     "symbol": "SPY",
@@ -18,7 +18,7 @@
     "DJT": {
       "ticker": "DJT",
       "name": "Trump Media",
-      "generated_at": "2026-09-07T14:37:55.827729+00:00",
+      "generated_at": "2026-09-07T14:52:15.936204+00:00",
       "price": 9.020000457763672,
       "change_pct": -5.25210058779193,
       "readings": {
@@ -187,7 +187,7 @@
     "F": {
       "ticker": "F",
       "name": "Ford",
-      "generated_at": "2026-09-07T14:38:10.591817+00:00",
+      "generated_at": "2026-09-07T14:52:31.329349+00:00",
       "price": 14.619999885559082,
       "change_pct": 1.45732158480687,
       "readings": {
@@ -380,7 +380,7 @@
     "STLA": {
       "ticker": "STLA",
       "name": "Stellantis",
-      "generated_at": "2026-09-07T14:38:26.857136+00:00",
+      "generated_at": "2026-09-07T14:52:47.055040+00:00",
       "price": 5.559999942779541,
       "change_pct": 1.2750487172993097,
       "readings": {
@@ -506,12 +506,6 @@
           "pct_from_52w_high": -54.500819793096376,
           "pct_from_52w_low": 10.099004609551576,
           "rsi": 52.920622537368565
-        },
-        "news": {
-          "recent_volume": 0.0512,
-          "baseline_volume": 0.024371428571428575,
-          "zscore": 4.397583820831502,
-          "headlines": []
         }
       },
       "signals": [
@@ -554,18 +548,11 @@
           "headline": "BULLISH RSI DIVERGENCE",
           "detail": "Price made a lower low ($5.25 to $5.05) while RSI made a higher low (25 to 29). Selling pressure is easing.",
           "value": 4.490136218927248
-        },
-        {
-          "key": "news_spike",
-          "family": "NEWS",
-          "level": "ALERT",
-          "headline": "NEWS SURGE - coverage 4.4\u03c3 above baseline",
-          "detail": "Coverage volume is 4.4 standard deviations above its 7-day baseline.",
-          "value": 4.397583820831502
         }
       ],
       "errors": [
-        "intraday: no bars for today yet"
+        "intraday: no bars for today yet",
+        "news: HTTP Error 429: Too Many Requests"
       ],
       "composite_state": "CONVERGENCE - multiple independent signals firing"
     }

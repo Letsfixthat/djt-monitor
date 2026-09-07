@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-07T12:57:05.288751+00:00",
+  "generated_at": "2026-09-07T13:05:21.442686+00:00",
   "mode": "PREMARKET",
   "market": {
     "symbol": "SPY",
@@ -18,7 +18,7 @@
     "DJT": {
       "ticker": "DJT",
       "name": "Trump Media",
-      "generated_at": "2026-09-07T12:57:05.288776+00:00",
+      "generated_at": "2026-09-07T13:05:21.442713+00:00",
       "price": 9.020000457763672,
       "change_pct": -5.25210058779193,
       "readings": {
@@ -87,8 +87,8 @@
           "realized_vol": 0.6549688230660282,
           "realized_vol_pct": 65.49688230660283,
           "iv_rv_ratio": 1.0690559395928487,
-          "iv_rank": 100.0,
-          "iv_rank_days_history": 4,
+          "iv_rank": 80.0,
+          "iv_rank_days_history": 5,
           "iv_rank_usable": false,
           "term_structure": 0.9122148841330483,
           "spot": 9.020000457763672
@@ -187,7 +187,7 @@
     "F": {
       "ticker": "F",
       "name": "Ford",
-      "generated_at": "2026-09-07T12:57:21.186955+00:00",
+      "generated_at": "2026-09-07T13:05:38.729631+00:00",
       "price": 14.619999885559082,
       "change_pct": 1.45732158480687,
       "readings": {
@@ -260,8 +260,8 @@
           "realized_vol": 0.32317538721103695,
           "realized_vol_pct": 32.317538721103695,
           "iv_rv_ratio": 1.0500863884591107,
-          "iv_rank": 100.0,
-          "iv_rank_days_history": 4,
+          "iv_rank": 80.0,
+          "iv_rank_days_history": 5,
           "iv_rank_usable": false,
           "term_structure": 0.9229768624829093,
           "spot": 14.619999885559082
@@ -380,7 +380,7 @@
     "STLA": {
       "ticker": "STLA",
       "name": "Stellantis",
-      "generated_at": "2026-09-07T12:57:37.244218+00:00",
+      "generated_at": "2026-09-07T13:05:56.509217+00:00",
       "price": 5.559999942779541,
       "change_pct": 1.2750487172993097,
       "readings": {
@@ -453,8 +453,8 @@
           "realized_vol": 0.4701554438700458,
           "realized_vol_pct": 47.01554438700458,
           "iv_rv_ratio": 1.1195699862482456,
-          "iv_rank": 25.0,
-          "iv_rank_days_history": 4,
+          "iv_rank": 20.0,
+          "iv_rank_days_history": 5,
           "iv_rank_usable": false,
           "term_structure": 1.0486371633277567,
           "spot": 5.559999942779541
@@ -506,12 +506,6 @@
           "pct_from_52w_high": -54.500819793096376,
           "pct_from_52w_low": 10.099004609551576,
           "rsi": 52.920622537368565
-        },
-        "news": {
-          "recent_volume": 0.0236,
-          "baseline_volume": 0.024371428571428575,
-          "zscore": -0.12644809708461258,
-          "headlines": []
         }
       },
       "signals": [
@@ -557,7 +551,8 @@
         }
       ],
       "errors": [
-        "intraday: no bars for today yet"
+        "intraday: no bars for today yet",
+        "news: HTTP Error 429: Too Many Requests"
       ],
       "composite_state": "CONVERGENCE - multiple independent signals firing"
     }

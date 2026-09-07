@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-09-04T20:36:13.481406+00:00",
-  "mode": "CLOSE",
+  "generated_at": "2026-09-07T12:57:05.288751+00:00",
+  "mode": "PREMARKET",
   "market": {
     "symbol": "SPY",
     "price": 770.1900024414062,
@@ -18,7 +18,7 @@
     "DJT": {
       "ticker": "DJT",
       "name": "Trump Media",
-      "generated_at": "2026-09-04T20:36:13.481429+00:00",
+      "generated_at": "2026-09-07T12:57:05.288776+00:00",
       "price": 9.020000457763672,
       "change_pct": -5.25210058779193,
       "readings": {
@@ -46,13 +46,13 @@
           "atr_pct": 5.922018171240473
         },
         "volume": {
-          "volume": 4437964,
-          "avg_volume_20d": 4242143,
-          "rvol": 1.0461608179563575,
-          "volume_zscore": 0.16562486994942216,
+          "volume": 4452100,
+          "avg_volume_20d": 4242850,
+          "rvol": 1.0493182648455637,
+          "volume_zscore": 0.17696514084092882,
           "return_pct": -5.25210058779193,
           "return_10d_pct": -3.010749755146691,
-          "avg_rvol_10d": 0.8404856395481104
+          "avg_rvol_10d": 0.8408013842370309
         },
         "short_interest": {
           "shares_short": 16159778.0,
@@ -76,21 +76,21 @@
           "trend_state": "DOWNTREND"
         },
         "options": {
-          "iv_30d": 0.6962920996093751,
-          "dte_30d": 28,
-          "expiry_30d": "2026-10-02",
-          "expected_move_30d_pct": 19.285195729875777,
-          "iv_90d": 0.749025947265625,
-          "dte_90d": 77,
-          "expiry_90d": "2026-11-20",
-          "expected_move_90d_pct": 34.402958603713394,
+          "iv_30d": 0.7001983105468751,
+          "dte_30d": 32,
+          "expiry_30d": "2026-10-09",
+          "expected_move_30d_pct": 20.732401727642124,
+          "iv_90d": 0.7675804492187499,
+          "dte_90d": 102,
+          "expiry_90d": "2026-12-18",
+          "expected_move_90d_pct": 40.57677792400493,
           "realized_vol": 0.6549688230660282,
           "realized_vol_pct": 65.49688230660283,
-          "iv_rv_ratio": 1.063091974897225,
+          "iv_rv_ratio": 1.0690559395928487,
           "iv_rank": 100.0,
           "iv_rank_days_history": 4,
           "iv_rank_usable": false,
-          "term_structure": 0.9295967678439462,
+          "term_structure": 0.9122148841330483,
           "spot": 9.020000457763672
         },
         "structure": {
@@ -150,12 +150,6 @@
           "pct_from_52w_high": -49.8052264751039,
           "pct_from_52w_low": 29.597707016179164,
           "rsi": 47.93294588650672
-        },
-        "news": {
-          "recent_volume": 0.3479,
-          "baseline_volume": 0.25281428571428577,
-          "zscore": 1.7711681635523053,
-          "headlines": []
         }
       },
       "signals": [
@@ -164,7 +158,7 @@
           "family": "LEVELS",
           "level": "WATCH",
           "headline": "RESISTANCE INSIDE EXPECTED MOVE - $9.92 (+10.0%)",
-          "detail": "The market prices \u00b119.3% over 28d, but resistance sits only +10.0% away with 2 touches (last tested 34 bars ago). A call struck beyond that level needs a genuine break, not just drift.",
+          "detail": "The market prices \u00b120.7% over 32d, but resistance sits only +10.0% away with 2 touches (last tested 34 bars ago). A call struck beyond that level needs a genuine break, not just drift.",
           "value": 9.977822315470375
         },
         {
@@ -184,13 +178,16 @@
           "value": -0.6374762691585989
         }
       ],
-      "errors": [],
+      "errors": [
+        "intraday: no bars for today yet",
+        "news: HTTP Error 429: Too Many Requests"
+      ],
       "composite_state": "ACTIVE - LEVELS"
     },
     "F": {
       "ticker": "F",
       "name": "Ford",
-      "generated_at": "2026-09-04T20:36:34.926790+00:00",
+      "generated_at": "2026-09-07T12:57:21.186955+00:00",
       "price": 14.619999885559082,
       "change_pct": 1.45732158480687,
       "readings": {
@@ -218,13 +215,13 @@
           "atr_pct": 2.7597803308157474
         },
         "volume": {
-          "volume": 38777911,
-          "avg_volume_20d": 40420970,
-          "rvol": 0.9593513087973095,
-          "volume_zscore": -0.19104157565718224,
+          "volume": 39243000,
+          "avg_volume_20d": 40444225,
+          "rvol": 0.9702992207169256,
+          "volume_zscore": -0.1397311414130367,
           "return_pct": 1.45732158480687,
           "return_10d_pct": 4.953334998326797,
-          "avg_rvol_10d": 1.0096959492455375
+          "avg_rvol_10d": 1.0107907404374992
         },
         "short_interest": {
           "shares_short": 1665.0,
@@ -249,24 +246,24 @@
         },
         "earnings": {
           "next_earnings": "2026-10-22T20:00:00+00:00",
-          "days_until": 47
+          "days_until": 45
         },
         "options": {
-          "iv_30d": 0.31641308593749995,
-          "dte_30d": 28,
-          "expiry_30d": "2026-10-02",
-          "expected_move_30d_pct": 8.763690263356438,
-          "iv_90d": 0.3752503881835937,
-          "dte_90d": 77,
-          "expiry_90d": "2026-11-20",
-          "expected_move_90d_pct": 17.23534894596838,
+          "iv_30d": 0.3393620751953125,
+          "dte_30d": 32,
+          "expiry_30d": "2026-10-09",
+          "expected_move_30d_pct": 10.04828313364589,
+          "iv_90d": 0.3676821044921875,
+          "dte_90d": 102,
+          "expiry_90d": "2026-12-18",
+          "expected_move_90d_pct": 19.436861785361152,
           "realized_vol": 0.32317538721103695,
           "realized_vol_pct": 32.317538721103695,
-          "iv_rv_ratio": 0.9790754446621235,
-          "iv_rank": 25.0,
+          "iv_rv_ratio": 1.0500863884591107,
+          "iv_rank": 100.0,
           "iv_rank_days_history": 4,
           "iv_rank_usable": false,
-          "term_structure": 0.8432052195045107,
+          "term_structure": 0.9229768624829093,
           "spot": 14.619999885559082
         },
         "structure": {
@@ -346,7 +343,7 @@
           "family": "LEVELS",
           "level": "WATCH",
           "headline": "RESISTANCE INSIDE EXPECTED MOVE - $14.87 (+1.7%)",
-          "detail": "The market prices \u00b18.8% over 28d, but resistance sits only +1.7% away with 2 touches (last tested 78 bars ago). A call struck beyond that level needs a genuine break, not just drift.",
+          "detail": "The market prices \u00b110.0% over 32d, but resistance sits only +1.7% away with 2 touches (last tested 78 bars ago). A call struck beyond that level needs a genuine break, not just drift.",
           "value": 1.709986333494684
         },
         {
@@ -375,6 +372,7 @@
         }
       ],
       "errors": [
+        "intraday: no bars for today yet",
         "news: HTTP Error 429: Too Many Requests"
       ],
       "composite_state": "COILED - compression building"
@@ -382,7 +380,7 @@
     "STLA": {
       "ticker": "STLA",
       "name": "Stellantis",
-      "generated_at": "2026-09-04T20:36:50.267295+00:00",
+      "generated_at": "2026-09-07T12:57:37.244218+00:00",
       "price": 5.559999942779541,
       "change_pct": 1.2750487172993097,
       "readings": {
@@ -410,13 +408,13 @@
           "atr_pct": 3.539094451234548
         },
         "volume": {
-          "volume": 16230650,
-          "avg_volume_20d": 19790837,
-          "rvol": 0.8201093056319623,
-          "volume_zscore": -0.7003272636929441,
+          "volume": 16240800,
+          "avg_volume_20d": 19791345,
+          "rvol": 0.8206011264014649,
+          "volume_zscore": -0.6984792491596037,
           "return_pct": 1.2750487172993097,
           "return_10d_pct": 6.513413146620217,
-          "avg_rvol_10d": 0.9442192285484395
+          "avg_rvol_10d": 0.9442684106253898
         },
         "short_interest": {
           "shares_short": 130665888.0,
@@ -441,24 +439,24 @@
         },
         "earnings": {
           "next_earnings": "2026-10-28T12:00:00+00:00",
-          "days_until": 53
+          "days_until": 50
         },
         "options": {
-          "iv_30d": 0.48145049804687495,
-          "dte_30d": 28,
-          "expiry_30d": "2026-10-02",
-          "expected_move_30d_pct": 13.334729913335277,
-          "iv_90d": 0.49463395996093756,
-          "dte_90d": 105,
+          "iv_30d": 0.526371923828125,
+          "dte_30d": 32,
+          "expiry_30d": "2026-10-09",
+          "expected_move_30d_pct": 15.585519157327294,
+          "iv_90d": 0.5019581054687501,
+          "dte_90d": 102,
           "expiry_90d": "2026-12-18",
-          "expected_move_90d_pct": 26.529688309874594,
+          "expected_move_90d_pct": 26.53512422507671,
           "realized_vol": 0.4701554438700458,
           "realized_vol_pct": 47.01554438700458,
-          "iv_rv_ratio": 1.0240240846385928,
-          "iv_rank": 0.0,
+          "iv_rv_ratio": 1.1195699862482456,
+          "iv_rank": 25.0,
           "iv_rank_days_history": 4,
           "iv_rank_usable": false,
-          "term_structure": 0.9733470344108526,
+          "term_structure": 1.0486371633277567,
           "spot": 5.559999942779541
         },
         "structure": {
@@ -508,6 +506,12 @@
           "pct_from_52w_high": -54.500819793096376,
           "pct_from_52w_low": 10.099004609551576,
           "rsi": 52.920622537368565
+        },
+        "news": {
+          "recent_volume": 0.0236,
+          "baseline_volume": 0.024371428571428575,
+          "zscore": -0.12644809708461258,
+          "headlines": []
         }
       },
       "signals": [
@@ -532,7 +536,7 @@
           "family": "LEVELS",
           "level": "WATCH",
           "headline": "RESISTANCE INSIDE EXPECTED MOVE - $5.57 (+0.2%)",
-          "detail": "The market prices \u00b113.3% over 28d, but resistance sits only +0.2% away with 2 touches (last tested 29 bars ago). A call struck beyond that level needs a genuine break, not just drift.",
+          "detail": "The market prices \u00b115.6% over 32d, but resistance sits only +0.2% away with 2 touches (last tested 29 bars ago). A call struck beyond that level needs a genuine break, not just drift.",
           "value": 0.17985594543472594
         },
         {
@@ -553,7 +557,7 @@
         }
       ],
       "errors": [
-        "news: HTTP Error 429: Too Many Requests"
+        "intraday: no bars for today yet"
       ],
       "composite_state": "CONVERGENCE - multiple independent signals firing"
     }
@@ -575,6 +579,10 @@
       {
         "d": "2026-09-04",
         "iv": 0.6963
+      },
+      {
+        "d": "2026-09-07",
+        "iv": 0.7002
       }
     ],
     "F": [
@@ -593,6 +601,10 @@
       {
         "d": "2026-09-04",
         "iv": 0.3164
+      },
+      {
+        "d": "2026-09-07",
+        "iv": 0.3394
       }
     ],
     "STLA": [
@@ -611,8 +623,12 @@
       {
         "d": "2026-09-04",
         "iv": 0.4815
+      },
+      {
+        "d": "2026-09-07",
+        "iv": 0.5264
       }
     ]
   },
-  "last_premarket_date": "2026-09-04"
+  "last_premarket_date": "2026-09-07"
 }

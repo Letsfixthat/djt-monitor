@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-07T13:05:21.442686+00:00",
+  "generated_at": "2026-09-07T13:26:24.132229+00:00",
   "mode": "PREMARKET",
   "market": {
     "symbol": "SPY",
@@ -18,7 +18,7 @@
     "DJT": {
       "ticker": "DJT",
       "name": "Trump Media",
-      "generated_at": "2026-09-07T13:05:21.442713+00:00",
+      "generated_at": "2026-09-07T13:26:24.132276+00:00",
       "price": 9.020000457763672,
       "change_pct": -5.25210058779193,
       "readings": {
@@ -187,7 +187,7 @@
     "F": {
       "ticker": "F",
       "name": "Ford",
-      "generated_at": "2026-09-07T13:05:38.729631+00:00",
+      "generated_at": "2026-09-07T13:26:40.351760+00:00",
       "price": 14.619999885559082,
       "change_pct": 1.45732158480687,
       "readings": {
@@ -319,6 +319,12 @@
           "pct_from_52w_high": -17.772782221880846,
           "pct_from_52w_low": 31.593162352370395,
           "rsi": 58.54825148296527
+        },
+        "news": {
+          "recent_volume": 0.0177,
+          "baseline_volume": 0.011128571428571429,
+          "zscore": 1.1939476486649079,
+          "headlines": []
         }
       },
       "signals": [
@@ -372,15 +378,14 @@
         }
       ],
       "errors": [
-        "intraday: no bars for today yet",
-        "news: HTTP Error 429: Too Many Requests"
+        "intraday: no bars for today yet"
       ],
       "composite_state": "COILED - compression building"
     },
     "STLA": {
       "ticker": "STLA",
       "name": "Stellantis",
-      "generated_at": "2026-09-07T13:05:56.509217+00:00",
+      "generated_at": "2026-09-07T13:27:04.975816+00:00",
       "price": 5.559999942779541,
       "change_pct": 1.2750487172993097,
       "readings": {

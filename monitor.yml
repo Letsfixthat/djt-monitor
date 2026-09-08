@@ -1,0 +1,98 @@
+name: Market Monitor
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: [state.json]
+  schedule:
+    # All times UTC. The script decides the mode from the Eastern clock, so these
+    # windows are deliberately wide enough to cover both EDT and EST.
+    #
+    # Pre-market briefing: 12:50 UTC = 5:50am Pacific in summer, 13:50 = 5:50am in winter.
+    - cron: 50 12,13 * * 1-5
+    # Early session, every 15 min: covers 9:30-11:00 ET in both DST states.
+    - cron: 0,15,30,45 13-15 * * 1-5
+    # Rest of the session plus the after-close pass.
+    - cron: 0,30 16-21 * * 1-5
+  workflow_dispatch:
+    inputs:
+      force_notify:
+        description: Send a test push even if nothing new
+        type: boolean
+        default: false
+      mode:
+        description: Scan mode (AUTO picks from the clock)
+        type: choice
+        default: AUTO
+        options:
+          - AUTO
+          - PREMARKET
+          - EARLY
+          - REGULAR
+          - CLOSE
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-monitor
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v5
+
+      # Decide what kind of run this is BEFORE installing anything, so scheduled
+      # runs that land outside the trading windows cost seconds, not minutes.
+      - name: Decide session mode
+        id: mode
+        run: |
+          HM=$(TZ=America/New_York date +%H%M)
+          HM=$((10#$HM))
+          DOW=$(TZ=America/New_York date +%u)
+          MODE=SKIP
+          if [ "$DOW" -le 5 ]; then
+            if   [ "$HM" -ge 700  ] && [ "$HM" -lt 930  ]; then MODE=PREMARKET
+            elif [ "$HM" -ge 930  ] && [ "$HM" -le 1100 ]; then MODE=EARLY
+            elif [ "$HM" -gt 1100 ] && [ "$HM" -le 1600 ]; then MODE=REGULAR
+            elif [ "$HM" -gt 1600 ] && [ "$HM" -le 1700 ]; then MODE=CLOSE
+            fi
+          fi
+          # Manual and push-triggered runs always do something useful.
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            REQ="${{ inputs.mode }}"
+            if [ -n "$REQ" ] && [ "$REQ" != "AUTO" ]; then MODE="$REQ"; fi
+            if [ "$MODE" = "SKIP" ]; then MODE=REGULAR; fi
+          fi
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          if [ "$MODE" = "SKIP" ]; then echo "run=0" >> "$GITHUB_OUTPUT"; else echo "run=1" >> "$GITHUB_OUTPUT"; fi
+          echo "Session mode: $MODE  ($(TZ=America/New_York date '+%a %H:%M ET') / $(TZ=America/Los_Angeles date '+%H:%M PT'))"
+
+      - name: Install dependencies
+        if: steps.mode.outputs.run == 1
+        run: |
+          python3 -m pip install --upgrade pip || true
+          python3 -m pip install -r requirements.txt || python3 -m pip install --break-system-packages -r requirements.txt
+
+      - name: Run signal scan
+        if: steps.mode.outputs.run == 1
+        env:
+          DJT_WEBHOOK_URL: ${{ secrets.DJT_WEBHOOK_URL }}
+          DJT_FORCE_NOTIFY: ${{ inputs.force_notify }}
+          DJT_MODE: ${{ steps.mode.outputs.mode }}
+          DJT_SEC_UA: ${{ secrets.DJT_SEC_UA }}
+        run: python3 signals.py
+
+      - name: Commit updated state
+        if: always() && steps.mode.outputs.run == 1
+        run: |
+          git config user.name market-monitor
+          git config user.email actions@github.com
+          git add state.json 2>/dev/null || true
+          git diff --staged --quiet || git commit -m "state update"
+          git pull --rebase --autostash || true
+          git push || true

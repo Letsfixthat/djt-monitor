@@ -1,58 +1,58 @@
 {
-  "generated_at": "2026-09-23T13:15:35.298703+00:00",
-  "mode": "PREMARKET",
+  "generated_at": "2026-09-23T13:43:14.847003+00:00",
+  "mode": "EARLY",
   "market": {
     "symbol": "SPY",
-    "price": 773.5,
+    "price": 771.9199829101562,
     "above_200d_ma": true,
-    "drawdown_from_60d_high_pct": -0.5630694779810375,
-    "realized_vol_pct": 10.635563383982376,
-    "realized_vol_percentile": 30.555555555555557,
-    "return_5d_pct": 1.6586051724583273,
-    "return_20d_pct": 1.0160410586824487,
+    "drawdown_from_60d_high_pct": -0.7661878355587959,
+    "realized_vol_pct": 10.601554272693983,
+    "realized_vol_percentile": 29.761904761904763,
+    "return_5d_pct": 1.918426171549581,
+    "return_20d_pct": 1.1067903822397973,
     "regime": "RISK-ON",
-    "spy_session_move_pct": null,
-    "spy_premarket_pct": -0.12798965740142831
+    "spy_session_move_pct": -0.19973922561813406,
+    "spy_premarket_pct": -0.09049773755657187
   },
   "tickers": {
     "DJT": {
       "ticker": "DJT",
       "name": "Trump Media",
-      "generated_at": "2026-09-23T13:15:35.298726+00:00",
-      "price": 9.119999885559082,
-      "change_pct": 3.050841722613762,
+      "generated_at": "2026-09-23T13:43:14.847025+00:00",
+      "price": 9.199999809265137,
+      "change_pct": 0.8771921569070251,
       "readings": {
         "relative": {
           "available": true,
-          "beta": 1.5701400464372057,
-          "actual_move_pct": 3.050841722613762,
-          "market_move_pct": 1.6586051724583273,
-          "explained_by_market_pct": 2.6042424025047075,
-          "idiosyncratic_move_pct": 0.5802491060261945,
-          "idiosyncratic_zscore": -0.020145228815722872,
-          "idio_5d_pct": 0.5802491060261945,
-          "idio_5d_zscore": -0.020145228815722872,
-          "idio_20d_pct": -0.21790380485199984,
-          "idio_20d_zscore": -0.22050629774971447,
-          "idio_60d_pct": 19.48532536867671,
-          "idio_60d_zscore": 1.4582450518914274
+          "beta": 1.7138363569410302,
+          "actual_move_pct": 7.3426587417589895,
+          "market_move_pct": 1.918426171549581,
+          "explained_by_market_pct": 3.287868520908862,
+          "idiosyncratic_move_pct": 4.202001103692697,
+          "idiosyncratic_zscore": 0.33771960191390327,
+          "idio_5d_pct": 4.202001103692697,
+          "idio_5d_zscore": 0.33771960191390327,
+          "idio_20d_pct": -1.6833127629626417,
+          "idio_20d_zscore": -0.3381449457913039,
+          "idio_60d_pct": 14.068935941267954,
+          "idio_60d_zscore": 1.112823005142272
         },
         "volatility": {
-          "bbw": 17.009425598840306,
-          "bbw_percentile": 8.73015873015873,
+          "bbw": 16.940541681012597,
+          "bbw_percentile": 7.936507936507936,
           "squeeze_on": false,
           "days_in_squeeze": 0,
-          "momentum": -0.11062495708465647,
-          "atr_pct": 4.873167033733039
+          "momentum": -0.01837480068206787,
+          "atr_pct": 4.651486741803213
         },
         "volume": {
-          "volume": 4820400,
-          "avg_volume_20d": 3393120,
-          "rvol": 1.4206394115150658,
-          "volume_zscore": 1.4847840941654586,
-          "return_pct": 3.050841722613762,
-          "return_10d_pct": -1.1917623199642624,
-          "avg_rvol_10d": 0.8506954554031039
+          "volume": 275884,
+          "avg_volume_20d": 3196099,
+          "rvol": 0.08631897282787718,
+          "volume_zscore": -2.5253199439624043,
+          "return_pct": 0.986843790759262,
+          "return_10d_pct": 5.740528103446185,
+          "avg_rvol_10d": 0.7819897854844744
         },
         "short_interest": {
           "shares_short": 14096531.0,
@@ -66,9 +66,9 @@
           "squeeze_risk_score": 58.3
         },
         "trend": {
-          "price": 9.119999885559082,
-          "ma_fast": 9.1995001411438,
-          "ma_slow": 10.065025029182435,
+          "price": 9.210000038146973,
+          "ma_fast": 9.213300132751465,
+          "ma_slow": 10.05352502822876,
           "above_fast_ma": false,
           "above_slow_ma": false,
           "golden_cross": false,
@@ -84,42 +84,42 @@
           "put_call_oi": 0.110310021629416,
           "put_volume": 86.0,
           "call_volume": 578.0,
-          "otm_put_iv": 0.12500875,
+          "otm_put_iv": 0.062509375,
           "otm_call_iv": 0.062509375,
-          "put_skew": 1.9998400239964005,
-          "atm_put_iv": 0.062509375,
-          "iv_30d": 0.039072109375000004,
+          "put_skew": 1.0,
+          "atm_put_iv": 0.0312596875,
+          "iv_30d": 0.0312596875,
           "dte_30d": 30,
           "expiry_30d": "2026-10-23",
-          "expected_move_30d_pct": 1.1201625607364254,
-          "iv_90d": 0.0312596875,
+          "expected_move_30d_pct": 0.8961873868070483,
+          "iv_90d": 0.039072109375000004,
           "dte_90d": 86,
           "expiry_90d": "2026-12-18",
-          "expected_move_90d_pct": 1.5173557874956463,
-          "realized_vol": 0.49779469429473233,
-          "realized_vol_pct": 49.77946942947323,
-          "iv_rv_ratio": 0.078490409445518,
+          "expected_move_90d_pct": 1.8965733835253198,
+          "realized_vol": 0.49272307267897403,
+          "realized_vol_pct": 49.2723072678974,
+          "iv_rv_ratio": 0.06344271099390297,
           "iv_rank": 0.0,
           "iv_rank_days_history": 12,
           "iv_rank_usable": false,
-          "term_structure": 1.2499200247923146,
-          "spot": 9.119999885559082
+          "term_structure": 0.8000511874078976,
+          "spot": 9.210000038146973
         },
         "structure": {
-          "spot": 9.119999885559082,
+          "spot": 9.210000038146973,
           "resistance": {
             "price": 9.920000076293945,
             "touches": 2,
-            "bars_since_touch": 44,
-            "distance_pct": 8.771932026025686,
-            "distance_atr": 1.8000474721131279
+            "bars_since_touch": 45,
+            "distance_pct": 7.709012325800413,
+            "distance_atr": 1.657322212513701
           },
           "support": {
             "price": 8.962500095367432,
             "touches": 2,
-            "bars_since_touch": 54,
-            "distance_pct": -1.7269714053510077,
-            "distance_atr": -0.35438378949935584
+            "bars_since_touch": 55,
+            "distance_pct": -2.687295784521382,
+            "distance_atr": -0.5777283531349516
           },
           "levels_found": 7,
           "levels": [
@@ -140,11 +140,11 @@
               "touches": 2
             },
             {
-              "price": 7.84,
+              "price": 10.55,
               "touches": 3
             },
             {
-              "price": 10.55,
+              "price": 7.84,
               "touches": 3
             },
             {
@@ -154,27 +154,27 @@
           ],
           "high_52w": 17.969999313354492,
           "low_52w": 6.960000038146973,
-          "range_position_pct": 19.61852851594667,
-          "pct_from_52w_high": -49.24874661079419,
-          "pct_from_52w_low": 31.03448039616947,
-          "rsi": 52.224122289915925
+          "range_position_pct": 20.435968647759893,
+          "pct_from_52w_high": -48.74791101799032,
+          "pct_from_52w_low": 32.327586029712705,
+          "rsi": 53.55746275881497
         },
         "bearish_technicals": {
-          "obv_norm_change": 0.3772162493516292,
-          "price_change_pct": 0.21977476099979132,
-          "down_up_volume_ratio": 1.038485998959317,
+          "obv_norm_change": 0.33882527801389895,
+          "price_change_pct": -0.9677435563663073,
+          "down_up_volume_ratio": 1.0959331820403466,
           "lower_highs": true,
           "lower_lows": false,
           "failed_breakout": null,
           "below_ma_count": 2,
-          "ma20_slope_pct": 0.9198453202808876,
-          "ma50_slope_pct": 0.30748111649387955
+          "ma20_slope_pct": 0.602392537938301,
+          "ma50_slope_pct": 0.47547908329967914
         },
         "positioning": {
           "put_call_volume": 0.14878892733564014,
           "put_call_oi": 0.110310021629416,
-          "put_skew": 1.9998400239964005,
-          "otm_put_iv": 0.12500875,
+          "put_skew": 1.0,
+          "otm_put_iv": 0.062509375,
           "otm_call_iv": 0.062509375
         },
         "filings": {
@@ -257,21 +257,31 @@
         "intraday": {
           "date": "2026-09-23",
           "prior_close": 9.119999885559082,
-          "atr_pct": 4.873167033733039,
-          "premarket_last": 9.3377,
-          "premarket_change_pct": 2.3870626882970924,
-          "note": "pre-market print"
+          "atr_pct": 4.873167033732739,
+          "premarket_last": 9.33,
+          "premarket_change_pct": 2.302632862676224,
+          "open": 9.325599670410156,
+          "last": 9.199999809265137,
+          "session_high": 9.34000015258789,
+          "session_low": 9.180000305175781,
+          "elapsed_min": 15,
+          "elapsed_clock_min": 15,
+          "gap_pct": 2.254383634111967,
+          "move_pct": 0.8771921569070251,
+          "from_open_pct": -1.3468287893972586,
+          "move_vs_atr": 0.1800045331577964,
+          "cum_volume": 274435,
+          "intraday_rvol": 1.0783978560538188,
+          "spy_move_pct": -0.19973922561813406,
+          "explained_by_market_pct": -0.3423203467716054,
+          "market_driven": false
         },
         "bearish_score": {
-          "score": 14.0,
+          "score": 9.0,
           "drivers": [
             [
               "Trend state DOWNTREND",
               8
-            ],
-            [
-              "STEEP PUT SKEW - 2.00x",
-              5
             ],
             [
               "Below 200-day",
@@ -291,33 +301,17 @@
           "key": "prem_cheap",
           "family": "OPTIONS",
           "level": "WATCH",
-          "headline": "Cheap premium - IV/RV 0.08",
-          "detail": "ATM IV 4% vs realized 50% (ratio 0.08). IV rank 0 but only 12d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.1% over 30d, \u00b11.5% over 86d.",
-          "value": 0.078490409445518
-        },
-        {
-          "key": "iv_backwardation",
-          "family": "OPTIONS",
-          "level": "WATCH",
-          "headline": "IV BACKWARDATION - front 1.25x back",
-          "detail": "30d IV (4%) is well above 90d (3%). The market is pricing a near-term event. Longer-dated contracts are relatively cheaper and dodge the post-event collapse.",
-          "value": 1.2499200247923146
+          "headline": "Cheap premium - IV/RV 0.06",
+          "detail": "ATM IV 3% vs realized 49% (ratio 0.06). IV rank 0 but only 12d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b10.9% over 30d, \u00b11.9% over 86d.",
+          "value": 0.06344271099390297
         },
         {
           "key": "level_near_support",
           "family": "LEVELS",
           "level": "WATCH",
-          "headline": "APPROACHING SUPPORT - $8.96 (-1.7%)",
-          "detail": "2 touches, last tested 54 bars ago.",
-          "value": -1.7269714053510077
-        },
-        {
-          "key": "pos_put_skew",
-          "family": "OPTIONS",
-          "level": "WATCH",
-          "headline": "STEEP PUT SKEW - 2.00x",
-          "detail": "10% OTM put IV 13% vs OTM call IV 6%. The market is paying up for downside protection. For a put buyer this also means OTM puts are the expensive side of the chain - consider closer strikes.",
-          "value": 1.9998400239964005
+          "headline": "APPROACHING SUPPORT - $8.96 (-2.7%)",
+          "detail": "2 touches, last tested 55 bars ago.",
+          "value": -2.687295784521382
         },
         {
           "key": "filing_results",
@@ -329,50 +323,50 @@
         }
       ],
       "errors": [
-        "news: GDELT timeline too short (4 points)",
+        "news: HTTP Error 429: Too Many Requests",
         "tone: HTTP Error 429: Too Many Requests"
       ],
-      "composite_state": "BEARISH 14/100 - ACTIVE",
-      "bearish_score_value": 14.0
+      "composite_state": "BEARISH 9/100 - ACTIVE",
+      "bearish_score_value": 9.0
     },
     "F": {
       "ticker": "F",
       "name": "Ford",
-      "generated_at": "2026-09-23T13:16:20.237048+00:00",
-      "price": 13.170000076293945,
-      "change_pct": -0.30280061875487263,
+      "generated_at": "2026-09-23T13:43:42.591198+00:00",
+      "price": 12.939499855041504,
+      "change_pct": -1.750191495194775,
       "readings": {
         "relative": {
           "available": true,
-          "beta": 0.5029424349445036,
-          "actual_move_pct": -4.9783520741350396,
-          "market_move_pct": 1.6586051724583273,
-          "explained_by_market_pct": 0.8341829240477395,
-          "idiosyncratic_move_pct": -5.899846962865627,
-          "idiosyncratic_zscore": -1.1111774800246323,
-          "idio_5d_pct": -5.899846962865627,
-          "idio_5d_zscore": -1.1111774800246323,
-          "idio_20d_pct": -9.334468003339566,
-          "idio_20d_zscore": -0.8996670567046261,
-          "idio_60d_pct": -12.514700646041113,
-          "idio_60d_zscore": -1.2412459838750929
+          "beta": 0.5341411785650617,
+          "actual_move_pct": -4.148151256419997,
+          "market_move_pct": 1.918426171549581,
+          "explained_by_market_pct": 1.0247104162615523,
+          "idiosyncratic_move_pct": -5.154976117808569,
+          "idiosyncratic_zscore": -0.9202670171481129,
+          "idio_5d_pct": -5.154976117808569,
+          "idio_5d_zscore": -0.9202670171481129,
+          "idio_20d_pct": -7.8539986582935555,
+          "idio_20d_zscore": -0.6806819286023071,
+          "idio_60d_pct": -15.714063963291458,
+          "idio_60d_zscore": -1.4782560543694598
         },
         "volatility": {
-          "bbw": 10.265799338505726,
-          "bbw_percentile": 27.77777777777778,
+          "bbw": 11.699161837276941,
+          "bbw_percentile": 44.44444444444444,
           "squeeze_on": false,
           "days_in_squeeze": 0,
-          "momentum": -0.6389998912811272,
-          "atr_pct": 3.33109443809058
+          "momentum": -0.8417505502700813,
+          "atr_pct": 3.2806175669770905
         },
         "volume": {
-          "volume": 50081000,
-          "avg_volume_20d": 48287945,
-          "rvol": 1.037132559689587,
-          "volume_zscore": 0.10481480822857393,
-          "return_pct": -0.30280061875487263,
-          "return_10d_pct": -5.928570883614681,
-          "avg_rvol_10d": 1.2164802507605152
+          "volume": 2456502,
+          "avg_volume_20d": 45746905,
+          "rvol": 0.05369766533124445,
+          "volume_zscore": -2.192178952946966,
+          "return_pct": -1.7463970734870826,
+          "return_10d_pct": -3.791823316833942,
+          "avg_rvol_10d": 1.1075267698525153
         },
         "short_interest": {
           "shares_short": 5148.0,
@@ -386,9 +380,9 @@
           "squeeze_risk_score": 0.0
         },
         "trend": {
-          "price": 13.170000076293945,
-          "ma_fast": 14.082599964141846,
-          "ma_slow": 13.53114998817444,
+          "price": 12.9399995803833,
+          "ma_fast": 14.064399948120117,
+          "ma_slow": 13.530399985313416,
           "above_fast_ma": false,
           "above_slow_ma": false,
           "golden_cross": true,
@@ -404,45 +398,49 @@
           "put_call_oi": 0.47257844474761257,
           "put_volume": 423.0,
           "call_volume": 807.0,
-          "otm_put_iv": 0.062509375,
-          "otm_call_iv": 0.12500875,
-          "put_skew": 0.500039997200196,
-          "atm_put_iv": 0.062509375,
+          "otm_put_iv": 0.12500875,
+          "otm_call_iv": 0.062509375,
+          "put_skew": 1.9998400239964005,
+          "atm_put_iv": 0.0312596875,
           "iv_30d": 0.04688453125,
           "dte_30d": 30,
           "expiry_30d": "2026-10-23",
           "expected_move_30d_pct": 1.3441377346658023,
-          "iv_90d": 0.04688453125,
+          "iv_90d": 0.062509375,
           "dte_90d": 86,
           "expiry_90d": "2026-12-18",
-          "expected_move_90d_pct": 2.2757909795549933,
-          "realized_vol": 0.33441977862036615,
-          "realized_vol_pct": 33.441977862036616,
-          "iv_rv_ratio": 0.14019664579475544,
+          "expected_move_90d_pct": 3.034226171614341,
+          "realized_vol": 0.3206187040626329,
+          "realized_vol_pct": 32.06187040626329,
+          "iv_rv_ratio": 0.1462314289712839,
           "iv_rank": 0.0,
           "iv_rank_days_history": 12,
           "iv_rank_usable": false,
-          "term_structure": 1.0,
-          "spot": 13.170000076293945
+          "term_structure": 0.7500399940008998,
+          "spot": 12.9399995803833
         },
         "structure": {
-          "spot": 13.170000076293945,
+          "spot": 12.9399995803833,
           "resistance": {
-            "price": 13.470000267028809,
-            "touches": 3,
-            "bars_since_touch": 152,
-            "distance_pct": 2.27790576307485,
-            "distance_atr": 0.6838310369516786
+            "price": 13.15833330154419,
+            "touches": 6,
+            "bars_since_touch": 8,
+            "distance_pct": 1.6872776525578725,
+            "distance_atr": 0.5143170824026878
           },
           "support": {
             "price": 12.775000095367432,
             "touches": 2,
-            "bars_since_touch": 219,
-            "distance_pct": -2.9992405363574393,
-            "distance_atr": -0.9003769160653436
+            "bars_since_touch": 220,
+            "distance_pct": -1.2751119811935996,
+            "distance_atr": -0.3886804717113466
           },
           "levels_found": 7,
           "levels": [
+            {
+              "price": 12.78,
+              "touches": 2
+            },
             {
               "price": 13.16,
               "touches": 6
@@ -452,12 +450,12 @@
               "touches": 3
             },
             {
-              "price": 12.78,
-              "touches": 2
-            },
-            {
               "price": 14.02,
               "touches": 3
+            },
+            {
+              "price": 11.4,
+              "touches": 2
             },
             {
               "price": 14.51,
@@ -466,48 +464,64 @@
             {
               "price": 14.87,
               "touches": 2
-            },
-            {
-              "price": 11.4,
-              "touches": 2
             }
           ],
           "high_52w": 17.780000686645508,
           "low_52w": 11.109999656677246,
-          "range_position_pct": 30.884559243111564,
-          "pct_from_52w_high": -25.928011430360165,
-          "pct_from_52w_low": 18.54185853532959,
-          "rsi": 39.70889080196232
+          "range_position_pct": 27.436276478577433,
+          "pct_from_52w_high": -27.221602471014037,
+          "pct_from_52w_low": 16.4716469870114,
+          "rsi": 37.063264557023665
         },
         "bearish_technicals": {
-          "obv_norm_change": -0.20075103630937285,
-          "price_change_pct": -8.605133825458411,
-          "down_up_volume_ratio": 0.9477550915418731,
+          "obv_norm_change": -0.1563562624480142,
+          "price_change_pct": -7.106968435776984,
+          "down_up_volume_ratio": 0.9076274346062537,
           "lower_highs": false,
           "lower_lows": true,
           "failed_breakout": {
-            "price": 13.47,
-            "touches": 3,
-            "high": 14.130000114440918
+            "price": 13.16,
+            "touches": 6,
+            "high": 13.949999809265137
           },
           "below_ma_count": 3,
-          "ma20_slope_pct": -1.4397719066612469,
-          "ma50_slope_pct": -0.2351974173603888
+          "ma20_slope_pct": -1.599714518163009,
+          "ma50_slope_pct": -0.31752342170040526
         },
         "positioning": {
           "put_call_volume": 0.5241635687732342,
           "put_call_oi": 0.47257844474761257,
-          "put_skew": 0.500039997200196,
-          "otm_put_iv": 0.062509375,
-          "otm_call_iv": 0.12500875
+          "put_skew": 1.9998400239964005,
+          "otm_put_iv": 0.12500875,
+          "otm_call_iv": 0.062509375
         },
         "intraday": {
           "date": "2026-09-23",
           "prior_close": 13.170000076293945,
-          "atr_pct": 3.33109443809058,
-          "premarket_last": 13.01,
-          "premarket_change_pct": -1.2148828805395806,
-          "note": "pre-market print"
+          "atr_pct": 3.3310944380905094,
+          "premarket_last": 13.0,
+          "premarket_change_pct": -1.290813024366999,
+          "open": 12.970000267028809,
+          "last": 12.939499855041504,
+          "session_high": 13.100000381469727,
+          "session_low": 12.939499855041504,
+          "elapsed_min": 15,
+          "elapsed_clock_min": 15,
+          "gap_pct": -1.5186014282956406,
+          "move_pct": -1.750191495194775,
+          "from_open_pct": -0.23516122867660583,
+          "move_vs_atr": -0.525410350178496,
+          "cum_volume": 2350545,
+          "intraday_rvol": 0.6490356961763438,
+          "spy_move_pct": -0.19973922561813406,
+          "explained_by_market_pct": -0.1066889453773429,
+          "market_driven": false
+        },
+        "tone": {
+          "recent_tone": -0.15265,
+          "baseline_tone": -1.200642857142857,
+          "tone_shift": 1.047992857142857,
+          "baseline_sd": 1.1789867669887961
         }
       },
       "signals": [
@@ -523,88 +537,111 @@
           "key": "prem_cheap",
           "family": "OPTIONS",
           "level": "WATCH",
-          "headline": "Cheap premium - IV/RV 0.14",
-          "detail": "ATM IV 5% vs realized 33% (ratio 0.14). IV rank 0 but only 12d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.3% over 30d, \u00b12.3% over 86d.",
-          "value": 0.14019664579475544
+          "headline": "Cheap premium - IV/RV 0.15",
+          "detail": "ATM IV 5% vs realized 32% (ratio 0.15). IV rank 0 but only 12d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.3% over 30d, \u00b13.0% over 86d.",
+          "value": 0.1462314289712839
+        },
+        {
+          "key": "level_caps_downside",
+          "family": "LEVELS",
+          "level": "INFO",
+          "headline": "SUPPORT INSIDE EXPECTED MOVE - $12.78 (-1.3%)",
+          "detail": "Support 1.3% below with 2 touches. Puts struck under it require a break.",
+          "value": -1.2751119811935996
         },
         {
           "key": "level_near_resistance",
           "family": "LEVELS",
           "level": "WATCH",
-          "headline": "APPROACHING RESISTANCE - $13.47 (+2.3%)",
-          "detail": "3 touches, last tested 152 bars ago, 0.7 ATR away.",
-          "value": 2.27790576307485
+          "headline": "APPROACHING RESISTANCE - $13.16 (+1.7%)",
+          "detail": "6 touches, last tested 8 bars ago, 0.5 ATR away.",
+          "value": 1.6872776525578725
         },
         {
           "key": "level_near_support",
           "family": "LEVELS",
           "level": "WATCH",
-          "headline": "APPROACHING SUPPORT - $12.78 (-3.0%)",
-          "detail": "2 touches, last tested 219 bars ago.",
-          "value": -2.9992405363574393
+          "headline": "APPROACHING SUPPORT - $12.78 (-1.3%)",
+          "detail": "2 touches, last tested 220 bars ago.",
+          "value": -1.2751119811935996
         },
         {
           "key": "bear_failed_breakout",
           "family": "BEARISH",
           "level": "ALERT",
-          "headline": "FAILED BREAKOUT at $13.47",
-          "detail": "Pushed to $14.13 through a 3-touch level and closed back below it at $13.17. Trapped buyers above become supply.",
-          "value": 13.47
+          "headline": "FAILED BREAKOUT at $13.16",
+          "detail": "Pushed to $13.95 through a 6-touch level and closed back below it at $12.94. Trapped buyers above become supply.",
+          "value": 13.16
         },
         {
           "key": "bear_ma_stack",
           "family": "BEARISH",
           "level": "WATCH",
           "headline": "Below 20/50/200-day, all sloping down",
-          "detail": "20d slope -1.4%, 50d slope -0.2% over 5 sessions.",
-          "value": -1.4397719066612469
+          "detail": "20d slope -1.6%, 50d slope -0.3% over 5 sessions.",
+          "value": -1.599714518163009
+        },
+        {
+          "key": "pos_put_skew",
+          "family": "OPTIONS",
+          "level": "WATCH",
+          "headline": "STEEP PUT SKEW - 2.00x",
+          "detail": "10% OTM put IV 13% vs OTM call IV 6%. The market is paying up for downside protection. For a put buyer this also means OTM puts are the expensive side of the chain - consider closer strikes.",
+          "value": 1.9998400239964005
+        },
+        {
+          "key": "level_break_down_2026-09-23",
+          "family": "INTRADAY",
+          "level": "ALERT",
+          "headline": "BROKE SUPPORT $13.16 (6 touches)",
+          "detail": "Trading $12.94 through a level that held 6 times. -1.8% on the day. Volume 0.6x what is normal by this point.",
+          "value": -1.750191495194775
         }
       ],
       "errors": [
-        "news: HTTP Error 429: Too Many Requests",
-        "tone: HTTP Error 429: Too Many Requests"
+        "news: HTTP Error 429: Too Many Requests"
       ],
-      "composite_state": "CONVERGENCE - multiple independent signals firing",
+      "composite_state": "BREAKOUT DOWN - session move in progress",
       "bearish_score_value": null
     },
     "STLA": {
       "ticker": "STLA",
       "name": "Stellantis",
-      "generated_at": "2026-09-23T13:16:47.862641+00:00",
-      "price": 4.809999942779541,
-      "change_pct": -0.20747362086480647,
+      "generated_at": "2026-09-23T13:44:10.491131+00:00",
+      "price": 4.76639986038208,
+      "change_pct": -0.9064466302730501,
       "readings": {
         "relative": {
           "available": true,
-          "beta": 0.9166691697587752,
-          "actual_move_pct": -8.555138146789687,
-          "market_move_pct": 1.6586051724583273,
-          "explained_by_market_pct": 1.520392226394985,
-          "idiosyncratic_move_pct": -10.095952935907784,
-          "idiosyncratic_zscore": -1.518419536437635,
-          "idio_5d_pct": -10.095952935907784,
-          "idio_5d_zscore": -1.518419536437635,
-          "idio_20d_pct": -12.1374183513589,
-          "idio_20d_zscore": -0.23201498684849275,
-          "idio_60d_pct": -23.67046611878013,
-          "idio_60d_zscore": 1.3660662273685042
+          "beta": 0.9192635212598971,
+          "actual_move_pct": -6.724075619466041,
+          "market_move_pct": 1.918426171549581,
+          "explained_by_market_pct": 1.7635391977358112,
+          "idiosyncratic_move_pct": -8.451361656587569,
+          "idiosyncratic_zscore": -1.1923906259551114,
+          "idio_5d_pct": -8.451361656587569,
+          "idio_5d_zscore": -1.1923906259551114,
+          "idio_20d_pct": -9.735016431586589,
+          "idio_20d_zscore": -0.02635725363094155,
+          "idio_60d_pct": -25.014199467102653,
+          "idio_60d_zscore": 1.191008324074222
         },
         "volatility": {
-          "bbw": 15.757897764294244,
-          "bbw_percentile": 38.88888888888889,
+          "bbw": 17.705820892080304,
+          "bbw_percentile": 46.82539682539682,
           "squeeze_on": false,
           "days_in_squeeze": 0,
-          "momentum": -0.3930001735687254,
-          "atr_pct": 3.9594456189231484
+          "momentum": -0.42526025772094744,
+          "atr_pct": 3.7851884380315814
         },
         "volume": {
-          "volume": 16890000,
-          "avg_volume_20d": 21608990,
-          "rvol": 0.781619131666959,
-          "volume_zscore": -0.8611122735053903,
-          "return_pct": -0.20747362086480647,
-          "return_10d_pct": -10.760666754602877,
-          "avg_rvol_10d": 1.1015674405931781
+          "volume": 1821888,
+          "avg_volume_20d": 20404069,
+          "rvol": 0.089290423605401,
+          "volume_zscore": -2.7039714446628262,
+          "return_pct": -0.9064466302730501,
+          "return_10d_pct": -9.897922594455677,
+          "avg_rvol_10d": 1.0194545800423056
         },
         "short_interest": {
           "shares_short": 140804953.0,
@@ -618,9 +655,9 @@
           "squeeze_risk_score": 62.3
         },
         "trend": {
-          "price": 4.809999942779541,
-          "ma_fast": 5.463600044250488,
-          "ma_slow": 7.562950012683868,
+          "price": 4.76639986038208,
+          "ma_fast": 5.4475280380249025,
+          "ma_slow": 7.529482011795044,
           "above_fast_ma": false,
           "above_slow_ma": false,
           "golden_cross": false,
@@ -637,8 +674,8 @@
           "put_volume": 261.0,
           "call_volume": 1329.0,
           "otm_put_iv": 0.062509375,
-          "otm_call_iv": 0.12500875,
-          "put_skew": 0.500039997200196,
+          "otm_call_iv": 0.062509375,
+          "put_skew": 1.0,
           "atm_put_iv": 0.062509375,
           "iv_30d": 0.062509375,
           "dte_30d": 30,
@@ -648,23 +685,23 @@
           "dte_90d": 86,
           "expiry_90d": "2026-12-18",
           "expected_move_90d_pct": 3.7926613636736874,
-          "realized_vol": 0.41277022038047934,
-          "realized_vol_pct": 41.27702203804793,
-          "iv_rv_ratio": 0.15143867438494163,
+          "realized_vol": 0.39810501690708766,
+          "realized_vol_pct": 39.81050169070877,
+          "iv_rv_ratio": 0.15701730032351954,
           "iv_rank": 8.333333333333332,
           "iv_rank_days_history": 12,
           "iv_rank_usable": false,
           "term_structure": 0.8000255969795566,
-          "spot": 4.809999942779541
+          "spot": 4.76639986038208
         },
         "structure": {
-          "spot": 4.809999942779541,
+          "spot": 4.76639986038208,
           "resistance": {
             "price": 5.570000052452087,
             "touches": 4,
-            "bars_since_touch": 10,
-            "distance_pct": 15.800418268474381,
-            "distance_atr": 3.990563271084724
+            "bars_since_touch": 11,
+            "distance_pct": 16.859688981393806,
+            "distance_atr": 4.454121471456414
           },
           "support": null,
           "levels_found": 7,
@@ -690,8 +727,8 @@
               "touches": 2
             },
             {
-              "price": 9.23,
-              "touches": 3
+              "price": 9.27,
+              "touches": 2
             },
             {
               "price": 11.45,
@@ -700,36 +737,56 @@
           ],
           "high_52w": 12.220000267028809,
           "low_52w": 4.760000228881836,
-          "range_position_pct": 0.6702374482845815,
-          "pct_from_52w_high": -60.63829920071636,
-          "pct_from_52w_low": 1.050414107006259,
-          "rsi": 35.88957806992032
+          "range_position_pct": 0.08578594460481768,
+          "pct_from_52w_high": -60.99509201122964,
+          "pct_from_52w_low": 0.13444603345633688,
+          "rsi": 34.95341913760767
         },
         "bearish_technicals": {
-          "obv_norm_change": -0.25376243868871246,
-          "price_change_pct": -11.090571562947094,
-          "down_up_volume_ratio": 0.9904274607598651,
+          "obv_norm_change": -0.20969490527218065,
+          "price_change_pct": -8.689654177034301,
+          "down_up_volume_ratio": 0.962904240575033,
           "lower_highs": false,
           "lower_lows": true,
           "failed_breakout": null,
           "below_ma_count": 3,
-          "ma20_slope_pct": -1.4664405567439198,
-          "ma50_slope_pct": -1.0755023605476755
+          "ma20_slope_pct": -1.8836134595103138,
+          "ma50_slope_pct": -1.1194365869715783
         },
         "positioning": {
           "put_call_volume": 0.1963882618510158,
           "put_call_oi": 0.16522574447646493,
-          "put_skew": 0.500039997200196,
+          "put_skew": 1.0,
           "otm_put_iv": 0.062509375,
-          "otm_call_iv": 0.12500875
+          "otm_call_iv": 0.062509375
         },
         "intraday": {
           "date": "2026-09-23",
           "prior_close": 4.809999942779541,
-          "atr_pct": 3.9594456189231484,
-          "premarket_last": 4.7496,
-          "premarket_change_pct": -1.255716081040903,
-          "note": "pre-market print"
+          "atr_pct": 3.959445618923343,
+          "premarket_last": 4.79,
+          "premarket_change_pct": -0.41579923113229666,
+          "open": 4.78000020980835,
+          "last": 4.76639986038208,
+          "session_high": 4.806000232696533,
+          "session_low": 4.760000228881836,
+          "elapsed_min": 15,
+          "elapsed_clock_min": 15,
+          "gap_pct": -0.6236950795857066,
+          "move_pct": -0.9064466302730501,
+          "from_open_pct": -0.28452612613618644,
+          "move_vs_atr": -0.22893271369630078,
+          "cum_volume": 1818788,
+          "intraday_rvol": 1.1222415608812197,
+          "spy_move_pct": -0.19973922561813406,
+          "explained_by_market_pct": -0.18361298387545097,
+          "market_driven": false
+        },
+        "tone": {
+          "recent_tone": -0.66335,
+          "baseline_tone": -0.8205714285714285,
+          "tone_shift": 0.1572214285714285,
+          "baseline_sd": 0.624820545012236
         }
       },
       "signals": [
@@ -753,17 +810,17 @@
           "key": "prem_cheap",
           "family": "OPTIONS",
           "level": "WATCH",
-          "headline": "Cheap premium - IV/RV 0.15",
-          "detail": "ATM IV 6% vs realized 41% (ratio 0.15). IV rank 8 but only 12d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.8% over 30d, \u00b13.8% over 86d.",
-          "value": 0.15143867438494163
+          "headline": "Cheap premium - IV/RV 0.16",
+          "detail": "ATM IV 6% vs realized 40% (ratio 0.16). IV rank 8 but only 12d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.8% over 30d, \u00b13.8% over 86d.",
+          "value": 0.15701730032351954
         },
         {
           "key": "range_near_52w_low",
           "family": "LEVELS",
           "level": "WATCH",
-          "headline": "NEAR 52-WEEK LOW - +1.1% off the low",
-          "detail": "$4.81 against a 52w range of $4.76-$12.22 (1th percentile of the range).",
-          "value": 1.050414107006259
+          "headline": "NEAR 52-WEEK LOW - +0.1% off the low",
+          "detail": "$4.77 against a 52w range of $4.76-$12.22 (0th percentile of the range).",
+          "value": 0.13444603345633688
         },
         {
           "key": "rsi_bullish_divergence",
@@ -771,20 +828,19 @@
           "level": "WATCH",
           "headline": "BULLISH RSI DIVERGENCE",
           "detail": "Price made a lower low ($5.25 to $5.05) while RSI made a higher low (25 to 29). Selling pressure is easing.",
-          "value": 4.490151340828547
+          "value": 4.490117734246098
         },
         {
           "key": "bear_ma_stack",
           "family": "BEARISH",
           "level": "WATCH",
           "headline": "Below 20/50/200-day, all sloping down",
-          "detail": "20d slope -1.5%, 50d slope -1.1% over 5 sessions.",
-          "value": -1.4664405567439198
+          "detail": "20d slope -1.9%, 50d slope -1.1% over 5 sessions.",
+          "value": -1.8836134595103138
         }
       ],
       "errors": [
-        "news: HTTP Error 429: Too Many Requests",
-        "tone: HTTP Error 429: Too Many Requests"
+        "news: HTTP Error 429: Too Many Requests"
       ],
       "composite_state": "CONVERGENCE - multiple independent signals firing",
       "bearish_score_value": null
@@ -838,7 +894,7 @@
       },
       {
         "d": "2026-09-23",
-        "iv": 0.0391
+        "iv": 0.0313
       }
     ],
     "F": [

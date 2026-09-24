@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-24T13:00:25.030476+00:00",
+  "generated_at": "2026-09-24T13:15:20.281155+00:00",
   "mode": "PREMARKET",
   "market": {
     "symbol": "SPY",
@@ -12,13 +12,13 @@
     "return_20d_pct": 0.24807411845830796,
     "regime": "RISK-ON",
     "spy_session_move_pct": null,
-    "spy_premarket_pct": -0.47147049010878295
+    "spy_premarket_pct": -0.43891035142930024
   },
   "tickers": {
     "DJT": {
       "ticker": "DJT",
       "name": "Trump Media",
-      "generated_at": "2026-09-24T13:00:25.030497+00:00",
+      "generated_at": "2026-09-24T13:15:20.281177+00:00",
       "price": 9.0600004196167,
       "change_pct": -0.6578888892025958,
       "readings": {
@@ -99,8 +99,8 @@
           "realized_vol": 0.4918038644486554,
           "realized_vol_pct": 49.18038644486554,
           "iv_rv_ratio": 0.12710224444876442,
-          "iv_rank": 0.0,
-          "iv_rank_days_history": 12,
+          "iv_rank": 7.6923076923076925,
+          "iv_rank_days_history": 13,
           "iv_rank_usable": false,
           "term_structure": 1.0,
           "spot": 9.0600004196167
@@ -258,13 +258,23 @@
           "date": "2026-09-24",
           "prior_close": 9.0600004196167,
           "atr_pct": 4.8309893254183764,
-          "premarket_last": 8.97,
-          "premarket_change_pct": -0.993382068965798,
+          "premarket_last": 8.98,
+          "premarket_change_pct": -0.8830067981396739,
           "note": "pre-market print"
         },
+        "tone": {
+          "recent_tone": -3.2888,
+          "baseline_tone": -1.2562714285714287,
+          "tone_shift": -2.0325285714285712,
+          "baseline_sd": 0.8949230225703944
+        },
         "bearish_score": {
-          "score": 9.0,
+          "score": 17.0,
           "drivers": [
+            [
+              "NEGATIVE NEWS TONE - -2.0 vs baseline",
+              8
+            ],
             [
               "Trend state DOWNTREND",
               8
@@ -288,7 +298,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 0.13",
-          "detail": "ATM IV 6% vs realized 49% (ratio 0.13). IV rank 0 but only 12d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.8% over 29d, \u00b13.0% over 85d.",
+          "detail": "ATM IV 6% vs realized 49% (ratio 0.13). IV rank 8 but only 13d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.8% over 29d, \u00b13.0% over 85d.",
           "value": 0.12710224444876442
         },
         {
@@ -314,19 +324,26 @@
           "headline": "Results 8-K filed 2026-08-10",
           "detail": "Earnings release on file. Check the reaction against the levels.",
           "value": null
+        },
+        {
+          "key": "tone_negative",
+          "family": "NEWS",
+          "level": "WATCH",
+          "headline": "NEGATIVE NEWS TONE - -2.0 vs baseline",
+          "detail": "Average coverage tone -3.3 against a 14-day baseline of -1.3 (-2.3\u03c3).",
+          "value": -2.0325285714285712
         }
       ],
       "errors": [
-        "news: <urlopen error _ssl.c:983: The handshake operation timed out>",
-        "tone: HTTP Error 429: Too Many Requests"
+        "news: HTTP Error 429: Too Many Requests"
       ],
-      "composite_state": "BEARISH 9/100 - ACTIVE",
-      "bearish_score_value": 9.0
+      "composite_state": "BEARISH 17/100 - CONVERGENCE",
+      "bearish_score_value": 17.0
     },
     "F": {
       "ticker": "F",
       "name": "Ford",
-      "generated_at": "2026-09-24T13:01:33.817427+00:00",
+      "generated_at": "2026-09-24T13:15:58.031827+00:00",
       "price": 12.9399995803833,
       "change_pct": -1.2213801253987078,
       "readings": {
@@ -408,7 +425,7 @@
           "realized_vol_pct": 31.770575148516443,
           "iv_rv_ratio": 0.14757218284790577,
           "iv_rank": 0.0,
-          "iv_rank_days_history": 12,
+          "iv_rank_days_history": 13,
           "iv_rank_usable": false,
           "term_structure": 0.7500399940008998,
           "spot": 12.9399995803833
@@ -493,9 +510,15 @@
           "date": "2026-09-24",
           "prior_close": 12.9399995803833,
           "atr_pct": 3.2193794618364526,
-          "premarket_last": 12.9216,
-          "premarket_change_pct": -0.14219150680031545,
+          "premarket_last": 12.9103,
+          "premarket_change_pct": -0.2295176301885249,
           "note": "pre-market print"
+        },
+        "tone": {
+          "recent_tone": -0.6004499999999999,
+          "baseline_tone": -1.0711857142857142,
+          "tone_shift": 0.47073571428571426,
+          "baseline_sd": 1.239674152381033
         }
       },
       "signals": [
@@ -512,7 +535,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 0.15",
-          "detail": "ATM IV 5% vs realized 32% (ratio 0.15). IV rank 0 but only 12d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.3% over 29d, \u00b13.0% over 85d.",
+          "detail": "ATM IV 5% vs realized 32% (ratio 0.15). IV rank 0 but only 13d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.3% over 29d, \u00b13.0% over 85d.",
           "value": 0.14757218284790577
         },
         {
@@ -565,8 +588,7 @@
         }
       ],
       "errors": [
-        "news: HTTP Error 429: Too Many Requests",
-        "tone: HTTP Error 429: Too Many Requests"
+        "news: HTTP Error 429: Too Many Requests"
       ],
       "composite_state": "CONVERGENCE - multiple independent signals firing",
       "bearish_score_value": null
@@ -574,7 +596,7 @@
     "STLA": {
       "ticker": "STLA",
       "name": "Stellantis",
-      "generated_at": "2026-09-24T13:02:12.003688+00:00",
+      "generated_at": "2026-09-24T13:16:33.538871+00:00",
       "price": 4.619999885559082,
       "change_pct": -3.950105186709507,
       "readings": {
@@ -655,8 +677,8 @@
           "realized_vol": 0.41720347843575784,
           "realized_vol_pct": 41.72034784357578,
           "iv_rv_ratio": 0.18728084205566212,
-          "iv_rank": 0.0,
-          "iv_rank_days_history": 12,
+          "iv_rank": 7.6923076923076925,
+          "iv_rank_days_history": 13,
           "iv_rank_usable": false,
           "term_structure": 0.8333511093927587,
           "spot": 4.619999885559082
@@ -731,15 +753,9 @@
           "date": "2026-09-24",
           "prior_close": 4.619999885559082,
           "atr_pct": 4.137045750784723,
-          "premarket_last": 4.64,
-          "premarket_change_pct": 0.4329029206999069,
+          "premarket_last": 4.6596,
+          "premarket_change_pct": 0.857145355451161,
           "note": "pre-market print"
-        },
-        "tone": {
-          "recent_tone": -0.6125,
-          "baseline_tone": -0.8336714285714287,
-          "tone_shift": 0.22117142857142869,
-          "baseline_sd": 0.6440508691406419
         }
       },
       "signals": [
@@ -764,7 +780,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 0.19",
-          "detail": "ATM IV 8% vs realized 42% (ratio 0.19). IV rank 0 but only 12d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b12.2% over 29d, \u00b14.5% over 85d.",
+          "detail": "ATM IV 8% vs realized 42% (ratio 0.19). IV rank 8 but only 13d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b12.2% over 29d, \u00b14.5% over 85d.",
           "value": 0.18728084205566212
         },
         {
@@ -793,7 +809,8 @@
         }
       ],
       "errors": [
-        "news: GDELT timeline too short (5 points)"
+        "news: HTTP Error 429: Too Many Requests",
+        "tone: HTTP Error 429: Too Many Requests"
       ],
       "composite_state": "CONVERGENCE - multiple independent signals firing",
       "bearish_score_value": null

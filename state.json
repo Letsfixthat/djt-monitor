@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-25T13:01:05.941906+00:00",
+  "generated_at": "2026-09-25T13:15:24.691012+00:00",
   "mode": "PREMARKET",
   "market": {
     "symbol": "SPY",
@@ -12,13 +12,13 @@
     "return_20d_pct": 0.14358494692447987,
     "regime": "RISK-ON",
     "spy_session_move_pct": null,
-    "spy_premarket_pct": 0.2724272457796051
+    "spy_premarket_pct": 0.3434144984711729
   },
   "tickers": {
     "DJT": {
       "ticker": "DJT",
       "name": "Trump Media",
-      "generated_at": "2026-09-25T13:01:05.941929+00:00",
+      "generated_at": "2026-09-25T13:15:24.691030+00:00",
       "price": 9.100000381469727,
       "change_pct": 0.4415006622562556,
       "readings": {
@@ -100,7 +100,7 @@
           "realized_vol_pct": 51.40137377500208,
           "iv_rv_ratio": 0.07601374536414017,
           "iv_rank": 0.0,
-          "iv_rank_days_history": 13,
+          "iv_rank_days_history": 14,
           "iv_rank_usable": false,
           "term_structure": 0.6250599910013498,
           "spot": 9.100000381469727
@@ -243,8 +243,8 @@
           "date": "2026-09-25",
           "prior_close": 9.100000381469727,
           "atr_pct": 4.609132795750211,
-          "premarket_last": 9.17,
-          "premarket_change_pct": 0.7692265450099711,
+          "premarket_last": 9.16,
+          "premarket_change_pct": 0.6593364397264212,
           "note": "pre-market print"
         },
         "bearish_score": {
@@ -273,7 +273,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 0.08",
-          "detail": "ATM IV 4% vs realized 51% (ratio 0.08). IV rank 0 but only 13d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.1% over 28d, \u00b13.0% over 84d.",
+          "detail": "ATM IV 4% vs realized 51% (ratio 0.08). IV rank 0 but only 14d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.1% over 28d, \u00b13.0% over 84d.",
           "value": 0.07601374536414017
         },
         {
@@ -295,7 +295,7 @@
     "F": {
       "ticker": "F",
       "name": "Ford",
-      "generated_at": "2026-09-25T13:01:58.919518+00:00",
+      "generated_at": "2026-09-25T13:15:55.266233+00:00",
       "price": 12.600000381469727,
       "change_pct": -2.627505486391235,
       "readings": {
@@ -376,8 +376,8 @@
           "realized_vol": 0.32777965919948615,
           "realized_vol_pct": 32.77796591994861,
           "iv_rv_ratio": 0.07153362012232137,
-          "iv_rank": 0.0,
-          "iv_rank_days_history": 13,
+          "iv_rank": 7.142857142857142,
+          "iv_rank_days_history": 14,
           "iv_rank_usable": false,
           "term_structure": 1.0,
           "spot": 12.600000381469727
@@ -462,8 +462,8 @@
           "date": "2026-09-25",
           "prior_close": 12.600000381469727,
           "atr_pct": 3.308185858674294,
-          "premarket_last": 12.631,
-          "premarket_change_pct": 0.24602871104562052,
+          "premarket_last": 12.63,
+          "premarket_change_pct": 0.23809220334940484,
           "note": "pre-market print"
         }
       },
@@ -481,7 +481,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 0.07",
-          "detail": "ATM IV 2% vs realized 33% (ratio 0.07). IV rank 0 but only 13d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b10.6% over 28d, \u00b11.1% over 84d.",
+          "detail": "ATM IV 2% vs realized 33% (ratio 0.07). IV rank 7 but only 14d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b10.6% over 28d, \u00b11.1% over 84d.",
           "value": 0.07153362012232137
         },
         {
@@ -510,7 +510,7 @@
         }
       ],
       "errors": [
-        "news: HTTP Error 429: Too Many Requests",
+        "news: GDELT timeline too short (6 points)",
         "tone: HTTP Error 429: Too Many Requests"
       ],
       "composite_state": "CONVERGENCE - multiple independent signals firing",
@@ -519,7 +519,7 @@
     "STLA": {
       "ticker": "STLA",
       "name": "Stellantis",
-      "generated_at": "2026-09-25T13:02:38.099471+00:00",
+      "generated_at": "2026-09-25T13:16:32.758317+00:00",
       "price": 4.46999979019165,
       "change_pct": -3.246755391407974,
       "readings": {
@@ -600,8 +600,8 @@
           "realized_vol": 0.4276908652984497,
           "realized_vol_pct": 42.76908652984497,
           "iv_rv_ratio": 0.1644220220273545,
-          "iv_rank": 0.0,
-          "iv_rank_days_history": 13,
+          "iv_rank": 7.142857142857142,
+          "iv_rank_days_history": 14,
           "iv_rank_usable": false,
           "term_structure": 1.12498000299955,
           "spot": 4.46999979019165
@@ -676,15 +676,9 @@
           "date": "2026-09-25",
           "prior_close": 4.46999979019165,
           "atr_pct": 4.282168662444266,
-          "premarket_last": 4.54,
-          "premarket_change_pct": 1.5660002929295036,
+          "premarket_last": 4.55,
+          "premarket_change_pct": 1.7897139499623904,
           "note": "pre-market print"
-        },
-        "tone": {
-          "recent_tone": -1.16805,
-          "baseline_tone": -0.7064142857142858,
-          "tone_shift": -0.46163571428571426,
-          "baseline_sd": 0.6760446359493716
         }
       },
       "signals": [
@@ -701,7 +695,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 0.16",
-          "detail": "ATM IV 7% vs realized 43% (ratio 0.16). IV rank 0 but only 13d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.9% over 28d, \u00b13.0% over 84d.",
+          "detail": "ATM IV 7% vs realized 43% (ratio 0.16). IV rank 7 but only 14d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.9% over 28d, \u00b13.0% over 84d.",
           "value": 0.1644220220273545
         },
         {
@@ -746,7 +740,8 @@
         }
       ],
       "errors": [
-        "news: HTTP Error 429: Too Many Requests"
+        "news: HTTP Error 429: Too Many Requests",
+        "tone: HTTP Error 429: Too Many Requests"
       ],
       "composite_state": "CONVERGENCE - multiple independent signals firing",
       "bearish_score_value": null

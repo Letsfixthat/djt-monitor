@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-29T13:03:47.076295+00:00",
+  "generated_at": "2026-09-29T13:17:25.207445+00:00",
   "mode": "PREMARKET",
   "market": {
     "symbol": "SPY",
@@ -12,13 +12,13 @@
     "return_20d_pct": -0.4861233967709766,
     "regime": "RISK-ON",
     "spy_session_move_pct": null,
-    "spy_premarket_pct": 0.11587030804336429
+    "spy_premarket_pct": 0.13192286774756923
   },
   "tickers": {
     "DJT": {
       "ticker": "DJT",
       "name": "Trump Media",
-      "generated_at": "2026-09-29T13:03:47.076316+00:00",
+      "generated_at": "2026-09-29T13:17:25.207462+00:00",
       "price": 9.119999885559082,
       "change_pct": -0.21882338087966247,
       "readings": {
@@ -100,7 +100,7 @@
           "realized_vol_pct": 50.06422322900034,
           "iv_rv_ratio": 0.07804397402967592,
           "iv_rank": 0.0,
-          "iv_rank_days_history": 15,
+          "iv_rank_days_history": 16,
           "iv_rank_usable": false,
           "term_structure": 1.0,
           "spot": 9.119999885559082
@@ -216,9 +216,9 @@
           "note": "pre-market print"
         },
         "tone": {
-          "recent_tone": -2.0651,
+          "recent_tone": -2.0605,
           "baseline_tone": -2.369557142857143,
-          "tone_shift": 0.30445714285714276,
+          "tone_shift": 0.3090571428571427,
           "baseline_sd": 0.41291715134824686
         },
         "bearish_score": {
@@ -259,7 +259,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 0.08",
-          "detail": "ATM IV 4% vs realized 50% (ratio 0.08). IV rank 0 but only 15d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.1% over 31d, \u00b11.8% over 80d.",
+          "detail": "ATM IV 4% vs realized 50% (ratio 0.08). IV rank 0 but only 16d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.1% over 31d, \u00b11.8% over 80d.",
           "value": 0.07804397402967592
         },
         {
@@ -272,7 +272,7 @@
         }
       ],
       "errors": [
-        "news: GDELT timeline too short (7 points)"
+        "news: HTTP Error 429: Too Many Requests"
       ],
       "composite_state": "BEARISH 11/100 - CONVERGENCE",
       "bearish_score_value": 11.0
@@ -280,7 +280,7 @@
     "F": {
       "ticker": "F",
       "name": "Ford",
-      "generated_at": "2026-09-29T13:04:27.692187+00:00",
+      "generated_at": "2026-09-29T13:18:12.737915+00:00",
       "price": 12.380000114440918,
       "change_pct": -2.5963801944580145,
       "readings": {
@@ -361,8 +361,8 @@
           "realized_vol": 0.3387493817976504,
           "realized_vol_pct": 33.87493817976504,
           "iv_rv_ratio": 0.06921714661314442,
-          "iv_rank": 0.0,
-          "iv_rank_days_history": 15,
+          "iv_rank": 6.25,
+          "iv_rank_days_history": 16,
           "iv_rank_usable": false,
           "term_structure": 0.1871994008683565,
           "spot": 12.380000114440918
@@ -447,8 +447,8 @@
           "date": "2026-09-29",
           "prior_close": 12.380000114440918,
           "atr_pct": 3.2954947521783766,
-          "premarket_last": 12.3985,
-          "premarket_change_pct": 0.1494336461071777,
+          "premarket_last": 12.39,
+          "premarket_change_pct": 0.08077451911667755,
           "note": "pre-market print"
         }
       },
@@ -466,7 +466,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 0.07",
-          "detail": "ATM IV 2% vs realized 34% (ratio 0.07). IV rank 0 but only 15d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b10.7% over 31d, \u00b15.9% over 80d.",
+          "detail": "ATM IV 2% vs realized 34% (ratio 0.07). IV rank 6 but only 16d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b10.7% over 31d, \u00b15.9% over 80d.",
           "value": 0.06921714661314442
         },
         {
@@ -503,7 +503,7 @@
         }
       ],
       "errors": [
-        "news: HTTP Error 429: Too Many Requests",
+        "news: GDELT timeline too short (7 points)",
         "tone: HTTP Error 429: Too Many Requests"
       ],
       "composite_state": "CONVERGENCE - multiple independent signals firing",
@@ -512,7 +512,7 @@
     "STLA": {
       "ticker": "STLA",
       "name": "Stellantis",
-      "generated_at": "2026-09-29T13:05:00.935977+00:00",
+      "generated_at": "2026-09-29T13:18:43.819553+00:00",
       "price": 4.619999885559082,
       "change_pct": 0.4347822030685622,
       "readings": {
@@ -594,7 +594,7 @@
           "realized_vol_pct": 41.608638957802185,
           "iv_rv_ratio": 0.11267980021540337,
           "iv_rank": 0.0,
-          "iv_rank_days_history": 15,
+          "iv_rank_days_history": 16,
           "iv_rank_usable": false,
           "term_structure": 0.5000533281782761,
           "spot": 4.619999885559082
@@ -669,8 +669,8 @@
           "date": "2026-09-29",
           "prior_close": 4.619999885559082,
           "atr_pct": 4.0638290678808024,
-          "premarket_last": 4.6395,
-          "premarket_change_pct": 0.4220804096093156,
+          "premarket_last": 4.6305,
+          "premarket_change_pct": 0.22727520997865014,
           "note": "pre-market print"
         }
       },
@@ -688,7 +688,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 0.11",
-          "detail": "ATM IV 5% vs realized 42% (ratio 0.11). IV rank 0 but only 15d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.4% over 31d, \u00b14.4% over 80d.",
+          "detail": "ATM IV 5% vs realized 42% (ratio 0.11). IV rank 0 but only 16d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.4% over 31d, \u00b14.4% over 80d.",
           "value": 0.11267980021540337
         },
         {

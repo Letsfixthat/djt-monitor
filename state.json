@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-01T13:04:13.488921+00:00",
+  "generated_at": "2026-10-01T13:18:48.934367+00:00",
   "mode": "PREMARKET",
   "market": {
     "symbol": "SPY",
@@ -12,13 +12,13 @@
     "return_20d_pct": 0.11157756218971304,
     "regime": "RISK-ON",
     "spy_session_move_pct": null,
-    "spy_premarket_pct": 0.2845278973151455
+    "spy_premarket_pct": 0.23733594345867193
   },
   "tickers": {
     "DJT": {
       "ticker": "DJT",
       "name": "Trump Media",
-      "generated_at": "2026-10-01T13:04:13.488951+00:00",
+      "generated_at": "2026-10-01T13:18:48.934392+00:00",
       "price": 9.0600004196167,
       "change_pct": -0.43956000193668965,
       "readings": {
@@ -99,8 +99,8 @@
           "realized_vol": 0.42383810748650724,
           "realized_vol_pct": 42.383810748650724,
           "iv_rv_ratio": 0.14748408388924766,
-          "iv_rank": 0.0,
-          "iv_rank_days_history": 17,
+          "iv_rank": 5.555555555555555,
+          "iv_rank_days_history": 18,
           "iv_rank_usable": false,
           "term_structure": 1.0,
           "spot": 9.0600004196167
@@ -260,7 +260,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 0.15",
-          "detail": "ATM IV 6% vs realized 42% (ratio 0.15). IV rank 0 but only 17d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.8% over 29d, \u00b12.9% over 78d.",
+          "detail": "ATM IV 6% vs realized 42% (ratio 0.15). IV rank 6 but only 18d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.8% over 29d, \u00b12.9% over 78d.",
           "value": 0.14748408388924766
         },
         {
@@ -281,7 +281,7 @@
         }
       ],
       "errors": [
-        "news: GDELT timeline too short (7 points)",
+        "news: HTTP Error 429: Too Many Requests",
         "tone: HTTP Error 429: Too Many Requests"
       ],
       "composite_state": "BEARISH 11/100 - CONVERGENCE",
@@ -290,7 +290,7 @@
     "F": {
       "ticker": "F",
       "name": "Ford",
-      "generated_at": "2026-10-01T13:04:43.839102+00:00",
+      "generated_at": "2026-10-01T13:19:18.304255+00:00",
       "price": 12.0600004196167,
       "change_pct": -1.9512176211098575,
       "readings": {
@@ -372,7 +372,7 @@
           "realized_vol_pct": 34.015547598927235,
           "iv_rv_ratio": 0.13783265171212067,
           "iv_rank": 0.0,
-          "iv_rank_days_history": 17,
+          "iv_rank_days_history": 18,
           "iv_rank_usable": false,
           "term_structure": 0.052990620676718496,
           "spot": 12.0600004196167
@@ -453,15 +453,9 @@
           "date": "2026-10-01",
           "prior_close": 12.0600004196167,
           "atr_pct": 3.26509474398005,
-          "premarket_last": 12.0534,
-          "premarket_change_pct": -0.05472984566371464,
+          "premarket_last": 12.0499,
+          "premarket_change_pct": -0.08375140352624433,
           "note": "pre-market print"
-        },
-        "tone": {
-          "recent_tone": 0.65675,
-          "baseline_tone": -0.6821222222222221,
-          "tone_shift": 1.338872222222222,
-          "baseline_sd": 1.282387242413996
         }
       },
       "signals": [
@@ -478,7 +472,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 0.14",
-          "detail": "ATM IV 5% vs realized 34% (ratio 0.14). IV rank 0 but only 17d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.3% over 29d, \u00b140.9% over 78d.",
+          "detail": "ATM IV 5% vs realized 34% (ratio 0.14). IV rank 0 but only 18d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b11.3% over 29d, \u00b140.9% over 78d.",
           "value": 0.13783265171212067
         },
         {
@@ -515,7 +509,8 @@
         }
       ],
       "errors": [
-        "news: HTTP Error 429: Too Many Requests"
+        "news: GDELT timeline too short (7 points)",
+        "tone: HTTP Error 429: Too Many Requests"
       ],
       "composite_state": "ACTIVE - BEARISH, OPTIONS",
       "bearish_score_value": null
@@ -523,7 +518,7 @@
     "STLA": {
       "ticker": "STLA",
       "name": "Stellantis",
-      "generated_at": "2026-10-01T13:05:14.525326+00:00",
+      "generated_at": "2026-10-01T13:19:50.589594+00:00",
       "price": 4.360000133514404,
       "change_pct": -1.580128612566345,
       "readings": {
@@ -604,8 +599,8 @@
           "realized_vol": 0.42161728454617975,
           "realized_vol_pct": 42.16172845461797,
           "iv_rv_ratio": 0.18532024566806382,
-          "iv_rank": 0.0,
-          "iv_rank_days_history": 17,
+          "iv_rank": 5.555555555555555,
+          "iv_rank_days_history": 18,
           "iv_rank_usable": false,
           "term_structure": 0.8333511093927587,
           "spot": 4.360000133514404
@@ -680,8 +675,8 @@
           "date": "2026-10-01",
           "prior_close": 4.360000133514404,
           "atr_pct": 4.3554063534731915,
-          "premarket_last": 4.3503,
-          "premarket_change_pct": -0.22248011966425896,
+          "premarket_last": 4.3615,
+          "premarket_change_pct": 0.03440060641437537,
           "note": "pre-market print"
         }
       },
@@ -699,7 +694,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 0.19",
-          "detail": "ATM IV 8% vs realized 42% (ratio 0.19). IV rank 0 but only 17d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b12.2% over 29d, \u00b14.3% over 78d.",
+          "detail": "ATM IV 8% vs realized 42% (ratio 0.19). IV rank 6 but only 18d of history - not yet reliable. Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b12.2% over 29d, \u00b14.3% over 78d.",
           "value": 0.18532024566806382
         },
         {
@@ -728,7 +723,7 @@
         }
       ],
       "errors": [
-        "news: GDELT timeline too short (7 points)",
+        "news: HTTP Error 429: Too Many Requests",
         "tone: HTTP Error 429: Too Many Requests"
       ],
       "composite_state": "CONVERGENCE - multiple independent signals firing",

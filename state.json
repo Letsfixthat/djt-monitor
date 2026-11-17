@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-17T21:23:36.549000+00:00",
+  "generated_at": "2026-11-17T21:34:24.571871+00:00",
   "mode": "CLOSE",
   "market": {
     "symbol": "SPY",
@@ -18,7 +18,7 @@
     "DJT": {
       "ticker": "DJT",
       "name": "Trump Media",
-      "generated_at": "2026-11-17T21:23:36.549023+00:00",
+      "generated_at": "2026-11-17T21:34:24.571893+00:00",
       "price": 4.054999828338623,
       "change_pct": -0.6127474469343364,
       "readings": {
@@ -99,8 +99,8 @@
           "realized_vol": 1.3941279890707972,
           "realized_vol_pct": 139.41279890707972,
           "iv_rv_ratio": 0.6682609601825008,
-          "iv_rank": 84.78260869565217,
-          "iv_rank_days_history": 46,
+          "iv_rank": 85.1063829787234,
+          "iv_rank_days_history": 47,
           "iv_rank_usable": true,
           "term_structure": 1.032467172654575,
           "spot": 4.054999828338623
@@ -187,7 +187,15 @@
             }
           ],
           "departures_8k": [],
-          "other_8k": [],
+          "other_8k": [
+            {
+              "form": "8-K",
+              "date": "2026-11-17",
+              "accession": "0001437749-26-037406",
+              "doc": "djt20261117_8k.htm",
+              "items": "7.01,8.01,9.01"
+            }
+          ],
           "as_of": "2026-11-17",
           "form4_parsed": [
             {
@@ -281,7 +289,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "MIXED PREMIUM SIGNAL - IV/RV 0.67, rank 85",
-          "detail": "ATM IV 93% vs realized 139% (ratio 0.67). IV rank 85 (46d history). Realized volatility has expanded faster than implied. Options are historically expensive but still cheap against how much this is moving right now, which favours a buyer if the movement persists. Market is pricing \u00b127.2% over 31d, \u00b136.3% over 59d.",
+          "detail": "ATM IV 93% vs realized 139% (ratio 0.67). IV rank 85 (47d history). Realized volatility has expanded faster than implied. Options are historically expensive but still cheap against how much this is moving right now, which favours a buyer if the movement persists. Market is pricing \u00b127.2% over 31d, \u00b136.3% over 59d.",
           "value": 0.6682609601825008
         },
         {
@@ -335,7 +343,7 @@
     "F": {
       "ticker": "F",
       "name": "Ford",
-      "generated_at": "2026-11-17T21:24:05.827373+00:00",
+      "generated_at": "2026-11-17T21:34:54.038772+00:00",
       "price": 11.34000015258789,
       "change_pct": -1.9878958366716049,
       "readings": {
@@ -363,13 +371,13 @@
           "atr_pct": 3.0281085378066406
         },
         "volume": {
-          "volume": 40052667,
-          "avg_volume_20d": 43825173,
-          "rvol": 0.9139191916054338,
-          "volume_zscore": -0.3966334599552224,
+          "volume": 41097006,
+          "avg_volume_20d": 43877390,
+          "rvol": 0.9366328698906234,
+          "volume_zscore": -0.2928782246536658,
           "return_pct": -1.9878958366716049,
           "return_10d_pct": -10.497236903688222,
-          "avg_rvol_10d": 0.9405569068571976
+          "avg_rvol_10d": 0.9428282746857166
         },
         "short_interest": {
           "shares_short": 29676.0,
@@ -397,10 +405,10 @@
           "days_until": 84
         },
         "options": {
-          "put_call_volume": 0.26899161935658283,
+          "put_call_volume": 0.26826637907791856,
           "put_call_oi": 1.2644002302430493,
           "put_volume": 2985.0,
-          "call_volume": 11097.0,
+          "call_volume": 11127.0,
           "otm_put_iv": 0.38086556640624997,
           "otm_call_iv": 0.34766277343749996,
           "put_skew": 1.0955028709011865,
@@ -416,8 +424,8 @@
           "realized_vol": 0.31866371126924015,
           "realized_vol_pct": 31.866371126924015,
           "iv_rv_ratio": 1.0542277916959284,
-          "iv_rank": 15.217391304347828,
-          "iv_rank_days_history": 46,
+          "iv_rank": 17.02127659574468,
+          "iv_rank_days_history": 47,
           "iv_rank_usable": true,
           "term_structure": 0.911260685297138,
           "spot": 11.34000015258789
@@ -475,9 +483,9 @@
           "rsi": 33.37943451674636
         },
         "bearish_technicals": {
-          "obv_norm_change": -0.1157299096000039,
+          "obv_norm_change": -0.11678224855592653,
           "price_change_pct": -6.666662480441832,
-          "down_up_volume_ratio": 0.8767871179352094,
+          "down_up_volume_ratio": 0.877955952810516,
           "lower_highs": false,
           "lower_lows": true,
           "failed_breakout": {
@@ -490,7 +498,7 @@
           "ma50_slope_pct": -1.8981555850074772
         },
         "positioning": {
-          "put_call_volume": 0.26899161935658283,
+          "put_call_volume": 0.26826637907791856,
           "put_call_oi": 1.2644002302430493,
           "put_skew": 1.0955028709011865,
           "otm_put_iv": 0.38086556640624997,
@@ -511,7 +519,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 1.05",
-          "detail": "ATM IV 34% vs realized 32% (ratio 1.05). IV rank 15 (46d history). Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b19.8% over 31d, \u00b114.8% over 59d.",
+          "detail": "ATM IV 34% vs realized 32% (ratio 1.05). IV rank 17 (47d history). Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b19.8% over 31d, \u00b114.8% over 59d.",
           "value": 1.0542277916959284
         },
         {
@@ -565,7 +573,7 @@
     "STLA": {
       "ticker": "STLA",
       "name": "Stellantis",
-      "generated_at": "2026-11-17T21:24:32.931590+00:00",
+      "generated_at": "2026-11-17T21:35:23.138650+00:00",
       "price": 3.640000104904175,
       "change_pct": -1.886790634044322,
       "readings": {
@@ -646,8 +654,8 @@
           "realized_vol": 0.664836256533512,
           "realized_vol_pct": 66.4836256533512,
           "iv_rv_ratio": 0.7726364698573828,
-          "iv_rank": 2.1739130434782608,
-          "iv_rank_days_history": 46,
+          "iv_rank": 2.127659574468085,
+          "iv_rank_days_history": 47,
           "iv_rank_usable": true,
           "term_structure": 0.9563644487863867,
           "spot": 3.640000104904175
@@ -725,7 +733,7 @@
           "family": "OPTIONS",
           "level": "WATCH",
           "headline": "Cheap premium - IV/RV 0.77",
-          "detail": "ATM IV 51% vs realized 66% (ratio 0.77). IV rank 2 (46d history). Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b115.0% over 31d, \u00b121.6% over 59d.",
+          "detail": "ATM IV 51% vs realized 66% (ratio 0.77). IV rank 2 (47d history). Options look inexpensive relative to how much this has actually been moving. Market is pricing \u00b115.0% over 31d, \u00b121.6% over 59d.",
           "value": 0.7726364698573828
         },
         {
@@ -778,7 +786,7 @@
         }
       ],
       "errors": [
-        "news: GDELT timeline too short (6 points)",
+        "news: HTTP Error 429: Too Many Requests",
         "tone: HTTP Error 429: Too Many Requests"
       ],
       "composite_state": "CONVERGENCE - multiple independent signals firing",

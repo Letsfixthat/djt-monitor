@@ -1,1 +1,74 @@
+name: BTC15 alerts
 
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "live = alert session | backtest = calibrate | edge = test vs real prices | score | selftest"
+        type: choice
+        options: [live, backtest, edge, score, selftest]
+        default: live
+      minutes:
+        description: "Live session length in minutes (max 350)"
+        default: "120"
+      days:
+        description: "History days (blank = 45 for backtest, 7 for edge)"
+        default: ""
+  # 24/7 alerts: remove the # on the next two lines. Only do this in a PUBLIC repo,
+  # where Actions minutes are free. In a private repo it would use up the free minutes in days.
+  # schedule:
+  #   - cron: "0 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: btc15-${{ inputs.mode || 'live' }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      FEE: ${{ vars.FEE }}
+      SLIPPAGE: ${{ vars.SLIPPAGE }}
+      MIN_EDGE: ${{ vars.MIN_EDGE }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install numpy
+
+      - name: Run
+        run: |
+          MODE="${{ inputs.mode || 'live' }}"
+          MINS="${{ inputs.minutes || '350' }}"
+          DAYS="${{ inputs.days }}"
+          case "$MODE" in
+            live)     python btc15.py live --minutes "$MINS" ;;
+            backtest) python btc15.py backtest --days "${DAYS:-45}" ;;
+            edge)     python btc15.py edge --days "${DAYS:-7}" ;;
+            score)    python btc15.py score ;;
+            selftest) python btc15.py selftest ;;
+          esac
+
+      - name: Save logs, reports and model to the repo
+        if: always()
+        run: |
+          git config user.name "btc15-bot"
+          git config user.email "btc15-bot@users.noreply.github.com"
+          for p in logs reports model.json; do
+            if [ -e "$p" ]; then git add -A "$p"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m "btc15: ${{ inputs.mode || 'live' }} results"
+            git pull --rebase
+            git push
+          fi

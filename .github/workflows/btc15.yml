@@ -14,10 +14,11 @@ on:
       days:
         description: "History days (blank = 45 for backtest, 7 for edge)"
         default: ""
-  # 24/7 alerts: remove the # on the next two lines. Only do this in a PUBLIC repo,
-  # where Actions minutes are free. In a private repo it would use up the free minutes in days.
-  # schedule:
-  #   - cron: "0 */6 * * *"
+  # Daily 6:02 AM Pacific (14:02 UTC in winter). Runs moderate for 350 min (ends about 11:52 AM).
+  # In summer (daylight time, mid-March to early November) change 14 to 13 to stay at 6 AM.
+  # Only use this in a PUBLIC repo: 350 min x 30 days is far above the private free minutes.
+  schedule:
+    - cron: "2 14 * * *"
 
 permissions:
   contents: write

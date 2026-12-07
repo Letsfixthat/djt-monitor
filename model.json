@@ -1,0 +1,42 @@
+{
+  "type": "z_all",
+  "version": 4,
+  "features": [
+    "zl",
+    "tr1h",
+    "tr1d",
+    "tr1w",
+    "ta_ema",
+    "ta_macd",
+    "ta_rsi",
+    "ta_bb",
+    "ta_cross",
+    "ta_hs",
+    "ta_flag"
+  ],
+  "blend": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "coef": [
+    -0.1011,
+    1.02737,
+    -0.01031,
+    -0.00245,
+    -0.00461,
+    -0.0008,
+    0.00013,
+    7e-05,
+    0.00286,
+    -0.00135,
+    0.00091,
+    -0.00015
+  ],
+  "signals_verdict": "no measurable effect",
+  "l2_sig": 50000.0,
+  "trained_through": "2026-12-08T00:00:00Z",
+  "train_days": 14,
+  "oos_logloss": 0.48126,
+  "basis_sd": null
+}

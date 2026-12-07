@@ -4,10 +4,10 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "lean = which side is winning | live = mispricing | backtest | edge | score | selftest"
+        description: "moderate = leading side | risky = mispricing | backtest | 7day_market_replay | score | selftest"
         type: choice
-        options: [lean, live, backtest, edge, score, selftest]
-        default: lean
+        options: [moderate, risky, backtest, 7day_market_replay, score, selftest]
+        default: moderate
       minutes:
         description: "Alert session length in minutes (max 350)"
         default: "120"
@@ -23,7 +23,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: btc15-${{ inputs.mode || 'lean' }}
+  group: btc15-${{ inputs.mode || 'moderate' }}
   cancel-in-progress: false
 
 jobs:
@@ -52,16 +52,16 @@ jobs:
 
       - name: Run
         run: |
-          MODE="${{ inputs.mode || 'lean' }}"
+          MODE="${{ inputs.mode || 'moderate' }}"
           MINS="${{ inputs.minutes || '350' }}"
           DAYS="${{ inputs.days }}"
           case "$MODE" in
-            lean)     python btc15.py lean --minutes "$MINS" ;;
-            live)     python btc15.py live --minutes "$MINS" ;;
-            backtest) python btc15.py backtest --days "${DAYS:-45}" ;;
-            edge)     python btc15.py edge --days "${DAYS:-7}" ;;
-            score)    python btc15.py score ;;
-            selftest) python btc15.py selftest ;;
+            moderate)        python btc15.py lean --minutes "$MINS" ;;
+            risky)           python btc15.py live --minutes "$MINS" ;;
+            backtest)        python btc15.py backtest --days "${DAYS:-45}" ;;
+            7day_market_replay) python btc15.py edge --days "${DAYS:-7}" ;;
+            score)           python btc15.py score ;;
+            selftest)        python btc15.py selftest ;;
           esac
 
       - name: Save logs, reports and model to the repo
@@ -73,7 +73,7 @@ jobs:
             if [ -e "$p" ]; then git add -A "$p"; fi
           done
           if ! git diff --cached --quiet; then
-            git commit -m "btc15: ${{ inputs.mode || 'lean' }} results"
+            git commit -m "btc15: ${{ inputs.mode || 'moderate' }} results"
             git pull --rebase
             git push
           fi

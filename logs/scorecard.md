@@ -1,12 +1,19 @@
 # BTC15 alert scorecard
 
-lean: 39 settled, won 34 (87%) vs model's 85%; paper P&L +11.0c/contract (+/-5.3c) over 39 priced.  
+lean: 46 settled, won 41 (89%) vs model's 85%; paper P&L +12.9c/contract (+/-4.5c) over 46 priced.  
 live: 4 settled, won 1 (25%) vs model's 77%; paper P&L -45.5c/contract (+/-23.5c) over 4 priced.
 
 Paper P&L assumes you paid the contract ask + markup at alert time. Under ~100 alerts, treat it as noise.
 
 | Time (UTC) | Mode | Window | Side | Model | Ask | Result | P&L |
 |---|---|---|---|---|---|---|---|
+| 2026-12-10T21:20:02Z | lean | 1:15-1:30 PM PT | no | 90% | 69c | no | +28c |
+| 2026-12-10T21:08:38Z | lean | 1:00-1:15 PM PT | yes | 90% | 80c | yes | +17c |
+| 2026-12-10T20:51:57Z | lean | 12:45-1:00 PM PT | no | 84% | 72c | no | +25c |
+| 2026-12-10T20:25:23Z | lean | 12:15-12:30 PM PT | no | 84% | 77c | no | +20c |
+| 2026-12-10T19:37:20Z | lean | 11:30-11:45 AM PT | no | 88% | 72c | no | +25c |
+| 2026-12-10T18:53:19Z | lean | 10:45-11:00 AM PT | no | 81% | 74c | no | +23c |
+| 2026-12-10T18:37:23Z | lean | 10:30-10:45 AM PT | no | 82% | 69c | no | +28c |
 | 2026-12-10T05:10:26Z | lean | 9:00-9:15 PM PT | no | 87% | 72c | no | +25c |
 | 2026-12-10T04:35:21Z | lean | 8:30-8:45 PM PT | yes | 89% | 79c | yes | +18c |
 | 2026-12-10T04:09:35Z | lean | 8:00-8:15 PM PT | no | 86% | 76c | no | +21c |
@@ -30,10 +37,3 @@ Paper P&L assumes you paid the contract ask + markup at alert time. Under ~100 a
 | 2026-12-08T16:55:32Z | lean | 8:45-9:00 AM PT | no | 79% | 65c | no | +32c |
 | 2026-12-08T15:55:05Z | lean | 7:45-8:00 AM PT | yes | 84% | 70c | no | -73c |
 | 2026-12-08T03:39:37Z | lean | 7:30-7:45 PM PT | yes | 98% | 83c | yes | +14c |
-| 2026-12-08T03:21:25Z | lean | 7:15-7:30 PM PT | yes | 90% | 80c | yes | +17c |
-| 2026-12-08T02:50:49Z | lean | 6:45-7:00 PM PT | no | 76% | 60c | no | +37c |
-| 2026-12-08T02:23:29Z | lean | 6:15-6:30 PM PT | no | 97% | 79c | no | +18c |
-| 2026-12-08T02:05:31Z | lean | 6:00-6:15 PM PT | yes | 78% | 68c | yes | +29c |
-| 2026-12-08T00:38:15Z | lean | 4:30-4:45 PM PT | no | 87% | 71c | no | +26c |
-| 2026-12-07T23:51:10Z | lean | 3:45-4:00 PM PT | no | 86% | 74c | no | +23c |
-| 2026-12-07T23:36:00Z | lean | 3:30-3:45 PM PT | no | 84% | 74c | no | +23c |

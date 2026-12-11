@@ -1,12 +1,13 @@
 # BTC15 alert scorecard
 
-lean: 46 settled, won 41 (89%) vs model's 85%; paper P&L +12.9c/contract (+/-4.5c) over 46 priced.  
+lean: 47 settled, won 42 (89%) vs model's 86%; paper P&L +12.8c/contract (+/-4.4c) over 47 priced.  
 live: 4 settled, won 1 (25%) vs model's 77%; paper P&L -45.5c/contract (+/-23.5c) over 4 priced.
 
 Paper P&L assumes you paid the contract ask + markup at alert time. Under ~100 alerts, treat it as noise.
 
 | Time (UTC) | Mode | Window | Side | Model | Ask | Result | P&L |
 |---|---|---|---|---|---|---|---|
+| 2026-12-11T07:50:05Z | lean | 11:45-12:00 AM PT | no | 98% | 89c | no | +8c |
 | 2026-12-10T21:20:02Z | lean | 1:15-1:30 PM PT | no | 90% | 69c | no | +28c |
 | 2026-12-10T21:08:38Z | lean | 1:00-1:15 PM PT | yes | 90% | 80c | yes | +17c |
 | 2026-12-10T20:51:57Z | lean | 12:45-1:00 PM PT | no | 84% | 72c | no | +25c |
@@ -36,4 +37,3 @@ Paper P&L assumes you paid the contract ask + markup at alert time. Under ~100 a
 | 2026-12-08T17:24:02Z | lean | 9:15-9:30 AM PT | yes | 84% | 74c | yes | +23c |
 | 2026-12-08T16:55:32Z | lean | 8:45-9:00 AM PT | no | 79% | 65c | no | +32c |
 | 2026-12-08T15:55:05Z | lean | 7:45-8:00 AM PT | yes | 84% | 70c | no | -73c |
-| 2026-12-08T03:39:37Z | lean | 7:30-7:45 PM PT | yes | 98% | 83c | yes | +14c |

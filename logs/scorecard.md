@@ -1,6 +1,6 @@
 # BTC15 alert scorecard
 
-lean: 109 settled, won 99 (91%) vs model's 87%; paper P&L +12.8c/contract (+/-2.8c) over 109 priced.  
+lean: 110 settled, won 99 (90%) vs model's 87%; paper P&L +11.9c/contract (+/-2.9c) over 110 priced.  
 live: 4 settled, won 1 (25%) vs model's 77%; paper P&L -45.5c/contract (+/-23.5c) over 4 priced.
 
 Paper P&L assumes you paid the contract ask + markup at alert time. Under ~100 alerts, treat it as noise.
@@ -13,7 +13,7 @@ Tracks the one lead from the backtest: alerts won more often when a 1-min trendl
 |---|---|---|---|---|
 | Agrees with alert | 3 | 67% | 89% | -8.7c |
 | Against alert | 0 | - | - | - |
-| No break | 35 | 91% | 89% | +12.0c |
+| No break | 36 | 89% | 89% | +9.4c |
 | Not recorded (older alerts) | 71 | 92% | 86% | +14.1c |
 
 ## STRONG (blend agrees) vs other moderate alerts
@@ -22,7 +22,7 @@ STRONG = the model + market blend also said the price was worth it after costs. 
 
 | Alerts | Settled | Won | Model said | Blend said | Paper P&L |
 |---|---|---|---|---|---|
-| STRONG | 30 | 90% | 90% | 83% | +10.9c |
+| STRONG | 31 | 87% | 91% | 83% | +7.8c |
 | Not tagged | 8 | 88% | 83% | 78% | +8.6c |
 | No blend recorded | 71 | 92% | 86% | - | +14.1c |
 
@@ -30,6 +30,7 @@ STRONG = the model + market blend also said the price was worth it after costs. 
 
 | Time (UTC) | Mode | Window | Side | Model | Ask | 1m trend | Result | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-22T00:37:33Z | lean | 4:30-4:45 PM PT | no | 92% | 81c | none | yes | -84c |
 | 2026-12-21T06:06:49Z | lean | 10:00-10:15 PM PT | no | 81% | 67c | none | no | +30c |
 | 2026-12-21T05:35:45Z | lean | 9:30-9:45 PM PT | no | 82% | 71c | none | no | +26c |
 | 2026-12-21T05:08:59Z | lean | 9:00-9:15 PM PT | no | 87% | 71c | none | no | +26c |
@@ -59,4 +60,3 @@ STRONG = the model + market blend also said the price was worth it after costs. 
 | 2026-12-15T20:22:26Z | lean | 12:15-12:30 PM PT | yes | 80% | 73c | none | yes | +24c |
 | 2026-12-15T14:36:01Z | lean | 6:30-6:45 AM PT | no | 96% | 82c | none | no | +15c |
 | 2026-12-15T07:21:08Z | lean | 11:15-11:30 PM PT | no | 84% | 77c | none | no | +20c |
-| 2026-12-15T06:50:13Z | lean | 10:45-11:00 PM PT | no | 87% | 75c | none | no | +22c |

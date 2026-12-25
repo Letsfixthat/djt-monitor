@@ -1,0 +1,73 @@
+name: BTC15 weekly tune-up
+
+# Refits the model every Sunday, in order:
+#   1. backtest on 90 days of Bitcoin prices (saves a new model.json, keeps the market blend weight)
+#   2. 7-day market replay on 30 days of real contract prices (refits the market blend, checks the buy rule)
+# Each step sends its usual one-line push. Results are saved to reports/ and model.json in the repo.
+# A session that is already running keeps its old model; the next session uses the new one.
+on:
+  schedule:
+    # Sundays 2:17 PM Pacific in winter (22:17 UTC). In daylight time it runs at 3:17 PM.
+    - cron: "17 22 * * 0"
+  workflow_dispatch: {}   # also lets you run it any time from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: btc15-tuneup
+  cancel-in-progress: false
+
+jobs:
+  tuneup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      FEE: ${{ vars.FEE }}
+      SLIPPAGE: ${{ vars.SLIPPAGE }}
+      MIN_EDGE: ${{ vars.MIN_EDGE }}
+      MIN_PROB: ${{ vars.MIN_PROB }}
+      SIGNALS_IN_ODDS: ${{ vars.SIGNALS_IN_ODDS }}
+      MIN_TAU: ${{ vars.MIN_TAU }}
+      MAX_TAU: ${{ vars.MAX_TAU }}
+      MARKET_BLEND: ${{ vars.MARKET_BLEND }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install numpy
+
+      - name: 1. Backtest (90 days)
+        run: python btc15.py backtest --days 90
+
+      - name: 2. Market replay (30 days, uses the new model)
+        run: python btc15.py edge --days 30
+
+      - name: Save reports and model to the repo
+        if: always()
+        run: |
+          git config user.name "btc15-bot"
+          git config user.email "btc15-bot@users.noreply.github.com"
+          for p in logs reports model.json; do
+            if [ -e "$p" ]; then git add -A "$p"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m "btc15: weekly tune-up"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Push a notice if the tune-up failed
+        if: failure()
+        run: |
+          if [ -n "$NTFY_TOPIC" ]; then
+            curl -s -H "Priority: 3" -H "Tags: warning" \
+              -d "BTC15 weekly tune-up failed - open Actions to see which step" \
+              "https://ntfy.sh/$NTFY_TOPIC" > /dev/null || true
+          fi

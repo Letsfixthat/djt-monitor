@@ -1,6 +1,6 @@
 # BTC15 alert scorecard
 
-lean: 140 settled, won 128 (91%) vs model's 88%; paper P&L +12.8c/contract (+/-2.4c) over 140 priced.  
+lean: 143 settled, won 130 (91%) vs model's 88%; paper P&L +12.2c/contract (+/-2.4c) over 143 priced.  
 live: 4 settled, won 1 (25%) vs model's 77%; paper P&L -45.5c/contract (+/-23.5c) over 4 priced.
 
 Paper P&L assumes you paid the contract ask + markup at alert time. Under ~100 alerts, treat it as noise.
@@ -11,9 +11,9 @@ Tracks the one lead from the backtest: alerts won more often when a 1-min trendl
 
 | Trendline break | Settled | Won | Model said | Paper P&L |
 |---|---|---|---|---|
-| Agrees with alert | 4 | 75% | 86% | -0.3c |
+| Agrees with alert | 5 | 80% | 88% | +2.0c |
 | Against alert | 0 | - | - | - |
-| No break | 65 | 92% | 89% | +12.1c |
+| No break | 67 | 91% | 89% | +10.9c |
 | Not recorded (older alerts) | 71 | 92% | 86% | +14.1c |
 
 ## STRONG (blend agrees) vs other moderate alerts
@@ -22,14 +22,17 @@ STRONG = the model + market blend also said the price was worth it after costs. 
 
 | Alerts | Settled | Won | Model said | Blend said | Paper P&L |
 |---|---|---|---|---|---|
-| STRONG | 53 | 92% | 91% | 83% | +12.3c |
-| Not tagged | 16 | 88% | 84% | 79% | +8.4c |
+| STRONG | 54 | 93% | 91% | 84% | +12.3c |
+| Not tagged | 18 | 83% | 84% | 78% | +4.4c |
 | No blend recorded | 71 | 92% | 86% | - | +14.1c |
 
 ## Last 30 alerts
 
 | Time (UTC) | Mode | Window | Side | Model | Ask | 1m trend | Result | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-28T21:06:03Z | lean | 1:00-1:15 PM PT | yes | 81% | 70c | none | yes | +27c |
+| 2026-12-28T20:52:25Z | lean | 12:45-1:00 PM PT | no | 90% | 80c | none | yes | -83c |
+| 2026-12-28T20:24:54Z | lean | 12:15-12:30 PM PT | yes | 97% | 86c | agrees | yes | +11c |
 | 2026-12-28T07:51:25Z | lean | 11:45-12:00 AM PT | yes | 78% | 63c | none | yes | +34c |
 | 2026-12-28T06:50:25Z | lean | 10:45-11:00 PM PT | yes | 95% | 85c | none | yes | +12c |
 | 2026-12-28T06:36:02Z | lean | 10:30-10:45 PM PT | no | 95% | 76c | none | no | +21c |
@@ -57,6 +60,3 @@ STRONG = the model + market blend also said the price was worth it after costs. 
 | 2026-12-23T20:37:04Z | lean | 12:30-12:45 PM PT | yes | 82% | 69c | none | yes | +28c |
 | 2026-12-23T20:21:23Z | lean | 12:15-12:30 PM PT | yes | 84% | 75c | none | yes | +22c |
 | 2026-12-23T02:05:07Z | lean | 6:00-6:15 PM PT | no | 100% | 92c | none | no | +5c |
-| 2026-12-23T01:50:13Z | lean | 5:45-6:00 PM PT | no | 88% | 80c | none | no | +17c |
-| 2026-12-23T01:07:47Z | lean | 5:00-5:15 PM PT | no | 85% | 76c | none | no | +21c |
-| 2026-12-22T20:25:35Z | lean | 12:15-12:30 PM PT | yes | 100% | 91c | none | yes | +6c |

@@ -1,6 +1,6 @@
 # BTC15 alert scorecard
 
-lean: 165 settled, won 147 (89%) vs model's 88%; paper P&L +10.1c/contract (+/-2.5c) over 165 priced.  
+lean: 168 settled, won 150 (89%) vs model's 88%; paper P&L +10.2c/contract (+/-2.4c) over 168 priced.  
 live: 4 settled, won 1 (25%) vs model's 77%; paper P&L -45.5c/contract (+/-23.5c) over 4 priced.
 
 Paper P&L assumes you paid the contract ask + markup at alert time. Under ~100 alerts, treat it as noise.
@@ -13,7 +13,7 @@ Tracks the one lead from the backtest: alerts won more often when a 1-min trendl
 |---|---|---|---|---|
 | Agrees with alert | 8 | 88% | 87% | +10.2c |
 | Against alert | 2 | 100% | 95% | +12.0c |
-| No break | 84 | 87% | 89% | +6.7c |
+| No break | 87 | 87% | 89% | +7.0c |
 | Not recorded (older alerts) | 71 | 92% | 86% | +14.1c |
 
 ## STRONG (blend agrees) vs other moderate alerts
@@ -22,14 +22,17 @@ STRONG = the model + market blend also said the price was worth it after costs. 
 
 | Alerts | Settled | Won | Model said | Blend said | Paper P&L |
 |---|---|---|---|---|---|
-| STRONG | 63 | 92% | 91% | 83% | +11.9c |
-| Not tagged | 31 | 77% | 86% | 79% | -2.5c |
+| STRONG | 65 | 92% | 91% | 83% | +11.9c |
+| Not tagged | 32 | 78% | 86% | 80% | -1.9c |
 | No blend recorded | 71 | 92% | 86% | - | +14.1c |
 
 ## Last 30 alerts
 
 | Time (UTC) | Mode | Window | Side | Model | Ask | 1m trend | Result | P&L |
 |---|---|---|---|---|---|---|---|---|
+| 2027-01-01T20:53:43Z | lean | 12:45-1:00 PM PT | no | 100% | 91c | none | no | +6c |
+| 2027-01-01T20:21:58Z | lean | 12:15-12:30 PM PT | no | 88% | 77c | none | no | +20c |
+| 2027-01-01T19:05:41Z | lean | 11:00-11:15 AM PT | no | 88% | 79c | none | no | +18c |
 | 2027-01-01T12:20:48Z | lean | 4:15-4:30 AM PT | no | 95% | 86c | none | no | +11c |
 | 2027-01-01T12:05:09Z | lean | 4:00-4:15 AM PT | yes | 82% | 70c | agrees | yes | +27c |
 | 2027-01-01T11:20:42Z | lean | 3:15-3:30 AM PT | no | 82% | 69c | agrees | no | +28c |
@@ -57,6 +60,3 @@ STRONG = the model + market blend also said the price was worth it after costs. 
 | 2026-12-28T20:24:54Z | lean | 12:15-12:30 PM PT | yes | 97% | 86c | agrees | yes | +11c |
 | 2026-12-28T07:51:25Z | lean | 11:45-12:00 AM PT | yes | 78% | 63c | none | yes | +34c |
 | 2026-12-28T06:50:25Z | lean | 10:45-11:00 PM PT | yes | 95% | 85c | none | yes | +12c |
-| 2026-12-28T06:36:02Z | lean | 10:30-10:45 PM PT | no | 95% | 76c | none | no | +21c |
-| 2026-12-28T05:23:26Z | lean | 9:15-9:30 PM PT | yes | 88% | 79c | none | yes | +18c |
-| 2026-12-28T01:35:28Z | lean | 5:30-5:45 PM PT | no | 97% | 81c | none | no | +16c |
